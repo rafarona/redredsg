@@ -112,6 +112,20 @@
       ],
       "rewrites": [
         {
+          "source": "/coordinacion",
+          "function": {
+            "functionId": "cursorCoordinador",
+            "region": "us-central1"
+          }
+        },
+        {
+          "source": "/coordinacion/**",
+          "function": {
+            "functionId": "cursorCoordinador",
+            "region": "us-central1"
+          }
+        },
+        {
           "source": "/asistente",
           "function": {
             "functionId": "redvetAssistant",
@@ -122,6 +136,34 @@
           "source": "/asistente/**",
           "function": {
             "functionId": "redvetAssistant",
+            "region": "us-central1"
+          }
+        },
+        {
+          "source": "/.well-known/oauth-protected-resource/coordinacion",
+          "function": {
+            "functionId": "cursorCoordinador",
+            "region": "us-central1"
+          }
+        },
+        {
+          "source": "/.well-known/oauth-protected-resource/coordinacion/**",
+          "function": {
+            "functionId": "cursorCoordinador",
+            "region": "us-central1"
+          }
+        },
+        {
+          "source": "/.well-known/oauth-authorization-server/coordinacion",
+          "function": {
+            "functionId": "cursorCoordinador",
+            "region": "us-central1"
+          }
+        },
+        {
+          "source": "/.well-known/oauth-authorization-server/coordinacion/**",
+          "function": {
+            "functionId": "cursorCoordinador",
             "region": "us-central1"
           }
         },
