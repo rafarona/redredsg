@@ -411,6 +411,7 @@
     }
 
   </style>
+  <link rel="stylesheet" href="/css/site-header-scroll.css?v=20261205">
 </head>
 <body class="p-0 sm:p-0">
 
@@ -764,46 +765,6 @@
             btn.addEventListener('click', ()=> window.scrollTo({ top: 0, behavior: 'smooth' }));
         })();
         
-        // Header scroll behavior for mobile devices
-        (function(){
-            let lastScrollTop = 0;
-            const header = document.querySelector('.rr-header');
-            const scrollThreshold = 100; // Minimum scroll distance to trigger hide/show
-
-            function handleScroll() {
-                if (window.innerWidth <= 768) {
-                    const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-                    if (Math.abs(scrollTop - lastScrollTop) > 5) {
-                        if (scrollTop > lastScrollTop && scrollTop > scrollThreshold) {
-                            header.classList.add('header-hidden');
-                        } else {
-                            header.classList.remove('header-hidden');
-                        }
-                    }
-                    lastScrollTop = scrollTop;
-                } else {
-                    header.classList.remove('header-hidden');
-                }
-            }
-
-            let ticking = false;
-            window.addEventListener('scroll', function() {
-                if (!ticking) {
-                    window.requestAnimationFrame(function() {
-                        handleScroll();
-                        ticking = false;
-                    });
-                    ticking = true;
-                }
-            });
-
-            window.addEventListener('resize', function() {
-                if (window.innerWidth > 768) {
-                    header.classList.remove('header-hidden');
-                }
-            });
-        })();
-
         // Cookie banner
         (function(){
             const cookieBanner = document.getElementById('cookieBanner');
@@ -820,6 +781,7 @@
             });
         })();
     </script>
+  <script src="/js/site-header-scroll.js?v=20261205"></script>
 </body>
 </html>
 

@@ -430,6 +430,7 @@
     }
 
   </style>
+  <link rel="stylesheet" href="/css/site-header-scroll.css?v=20261205">
 </head>
 <body>
       <header>
@@ -663,51 +664,6 @@
     </div>
 
     <script>
-        // Header scroll behavior for mobile devices
-        let lastScrollTop = 0;
-        const header = document.querySelector('header');
-        const scrollThreshold = 100; // Minimum scroll distance to trigger hide/show
-
-        function handleScroll() {
-            // Only apply on mobile devices
-            if (window.innerWidth <= 768) {
-                const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-                
-                // Only trigger after minimum scroll
-                if (Math.abs(scrollTop - lastScrollTop) > 5) {
-                    if (scrollTop > lastScrollTop && scrollTop > scrollThreshold) {
-                        // Scrolling down - hide header
-                        header.classList.add('header-hidden');
-                    } else {
-                        // Scrolling up - show header
-                        header.classList.remove('header-hidden');
-                    }
-                }
-                
-                lastScrollTop = scrollTop;
-            } else {
-                // Always show header on desktop
-                header.classList.remove('header-hidden');
-            }
-        }
-
-        // Add scroll event listener with throttling
-        let ticking = false;
-        window.addEventListener('scroll', function() {
-            if (!ticking) {
-                requestAnimationFrame(handleScroll);
-                ticking = true;
-            }
-            ticking = false;
-        });
-
-        // Handle resize events
-        window.addEventListener('resize', function() {
-            if (window.innerWidth > 768) {
-                header.classList.remove('header-hidden');
-            }
-        });
-
         // Cookie banner
         const cookieBanner = document.getElementById('cookieBanner');
         const cookieAccept = document.getElementById('cookieAccept');
@@ -722,5 +678,6 @@
             cookieBanner.style.display = 'none';
         });
     </script>
+  <script src="/js/site-header-scroll.js?v=20261205"></script>
 </body>
 </html> 
