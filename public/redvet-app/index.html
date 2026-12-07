@@ -732,37 +732,119 @@
 
     applyAdFreePolicy();
 
-    window.addEventListener('load', function () {
-      var dropStaleCaches = Promise.resolve();
+    function isRedvetAppUrl(raw) {
       try {
-        if (navigator.serviceWorker) {
-          dropStaleCaches = navigator.serviceWorker.getRegistrations().then(function (regs) {
-            return Promise.all(regs.map(function (reg) { return reg.unregister(); }));
-          });
+        var parsed = new URL(raw, window.location.href);
+        if (parsed.origin !== window.location.origin) return false;
+        return parsed.pathname === '/redvet-app' || parsed.pathname.indexOf('/redvet-app/') === 0;
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function isExactRedvetAppScope(scope) {
+      try {
+        var parsed = new URL(scope, window.location.href);
+        if (parsed.origin !== window.location.origin) return false;
+        var path = parsed.pathname;
+        if (path.length > 1 && path.charAt(path.length - 1) === '/') {
+          path = path.slice(0, -1);
         }
-        if (window.caches) {
-          dropStaleCaches = dropStaleCaches.then(function () {
-            return caches.keys().then(function (keys) {
-              return Promise.all(keys.map(function (key) { return caches.delete(key); }));
+        return path === '/redvet-app';
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function isRecoveryServiceWorker(reg) {
+      try {
+        var worker = reg.active || reg.waiting || reg.installing;
+        if (!worker || !worker.scriptURL) return false;
+        var parsed = new URL(worker.scriptURL, window.location.href);
+        return parsed.origin === window.location.origin &&
+          parsed.pathname === '/redvet-app/flutter_service_worker.js';
+      } catch (e) {
+        return false;
+      }
+    }
+
+    // No bloquea el arranque. No desregistra flutter_service_worker.js: ese worker
+    // hace skipWaiting, unregister y navigate por su cuenta. getRegistrations
+    // solo mira el scope exacto /redvet-app/; otros scopes del origen siguen igual.
+    function cleanupRedvetAppState() {
+      var jobs = [];
+      try {
+        if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) {
+          jobs.push(navigator.serviceWorker.getRegistrations().then(function (regs) {
+            var pending = [];
+            regs.forEach(function (reg) {
+              if (!isExactRedvetAppScope(reg.scope)) return;
+              if (isRecoveryServiceWorker(reg)) return;
+              pending.push(Promise.resolve(reg.unregister()));
             });
-          });
+            return Promise.all(pending);
+          }));
         }
       } catch (e) {}
-      dropStaleCaches.then(function () {
-      // Usar loadEntrypoint para asegurar que _flutter.buildConfig sea inicializado por el loader
-      _flutter.loader.loadEntrypoint({
-        entrypointUrl: "/redvet-app/main.dart.v148.js",
-        onEntrypointLoaded: function (engineInitializer) {
-          engineInitializer.initializeEngine({ hostElement: document.getElementById('rr-flutter-host') }).then(function (appRunner) {
-            appRunner.runApp().then(function () {
-              if (!__rrIsAdFreeUser) {
-                showAdsColumn();
-              }
+      try {
+        if (window.caches) {
+          jobs.push(caches.keys().then(function (names) {
+            return Promise.all(names.map(function (name) {
+              return caches.open(name).then(function (cache) {
+                return cache.keys().then(function (requests) {
+                  var ours = [];
+                  var foreign = false;
+                  requests.forEach(function (req) {
+                    if (isRedvetAppUrl(req.url)) ours.push(req);
+                    else foreign = true;
+                  });
+                  if (!ours.length) return;
+                  if (!foreign) return caches.delete(name);
+                  return Promise.all(ours.map(function (req) { return cache.delete(req); }));
+                });
+              });
+            }));
+          }));
+        }
+      } catch (e) {}
+      return Promise.all(jobs);
+    }
+
+    function startRedvetFlutter() {
+      if (window.__rrFlutterStarted) return;
+      window.__rrFlutterStarted = true;
+      try {
+        var pending = _flutter.loader.loadEntrypoint({
+          entrypointUrl: "/redvet-app/main.dart.v148.js",
+          onEntrypointLoaded: function (engineInitializer) {
+            engineInitializer.initializeEngine({ hostElement: document.getElementById('rr-flutter-host') }).then(function (appRunner) {
+              appRunner.runApp().then(function () {
+                if (!__rrIsAdFreeUser) {
+                  showAdsColumn();
+                }
+              });
             });
+          }
+        });
+        if (pending && typeof pending.then === 'function') {
+          pending.then(function () {}, function (err) {
+            console.warn('[RedVet] loadEntrypoint rechazo:', err);
           });
         }
-      });
-      });
+      } catch (err) {
+        console.warn('[RedVet] loadEntrypoint fallo:', err);
+      }
+    }
+
+    window.addEventListener('load', function () {
+      startRedvetFlutter();
+      try {
+        Promise.resolve(cleanupRedvetAppState()).then(function () {}, function (err) {
+          console.warn('[RedVet] Limpieza no completada:', err);
+        });
+      } catch (err) {
+        console.warn('[RedVet] Limpieza no completada:', err);
+      }
     });
 
     // Cookie banner
