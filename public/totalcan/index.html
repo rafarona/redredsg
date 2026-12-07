@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TotalCan | Hotel para mascotas</title>
+  <meta name="description" content="TotalCan es un hotel para mascotas: hotel, veterinaria y estética. Nombre comercial de Rafael Rodríguez Nadal.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://redredsg.com/totalcan/">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TotalCan | Hotel para mascotas">
+  <meta property="og:description" content="TotalCan es un hotel para mascotas: hotel, veterinaria y estética. Nombre comercial de Rafael Rodríguez Nadal.">
+  <meta property="og:url" content="https://redredsg.com/totalcan/">
+  <meta property="og:image" content="https://redredsg.com/images/totalcan-logo.png">
+  <link rel="icon" href="/images/totalcan-logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "TotalCan",
+    "description": "Hotel para mascotas: hotel, veterinaria y estética. Nombre comercial de Rafael Rodríguez Nadal.",
+    "image": "https://redredsg.com/images/totalcan-logo.png",
+    "url": "https://redredsg.com/totalcan/",
+    "sameAs": "https://www.facebook.com/totalcan"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f7f8fc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --line: #dfe5ef;
+      --red: #cf1422;
+      --radius: 20px;
+      --shadow: 0 20px 50px rgba(15, 23, 42, 0.09);
+      --headline: "Plus Jakarta Sans", sans-serif;
+      --body: "Inter", sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--body);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      text-rendering: optimizeLegibility;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container { width: min(760px, 92%); margin: 0 auto; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-wrap {
+      width: min(1180px, 92%);
+      margin: 0 auto;
+      min-height: 74px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.2rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+    }
+
+    .brand img {
+      width: 64px;
+      height: 64px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .hero-logo {
+      width: min(280px, 78%);
+      height: auto;
+      display: block;
+      margin: 0 auto 1.35rem;
+    }
+
+    nav ul {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      gap: 1.1rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #334155;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover { color: var(--red); }
+
+    main { flex: 1; padding: 72px 0 88px; }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: clamp(1.5rem, 4vw, 2.6rem);
+    }
+
+    .eyebrow {
+      color: var(--red);
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 0.55rem;
+    }
+
+    h1 {
+      font-family: var(--headline);
+      font-size: clamp(2.4rem, 6vw, 3.6rem);
+      letter-spacing: -0.045em;
+      line-height: 1.05;
+      margin-bottom: 0.85rem;
+    }
+
+    .lead {
+      font-size: 1.2rem;
+      color: var(--text);
+      margin-bottom: 1.4rem;
+    }
+
+    dl {
+      display: grid;
+      gap: 0.95rem;
+      margin-bottom: 1.7rem;
+    }
+
+    .fact {
+      display: grid;
+      gap: 0.15rem;
+      padding-top: 0.95rem;
+      border-top: 1px solid var(--line);
+    }
+
+    dt {
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    dd { font-size: 1.05rem; font-weight: 600; }
+
+    .facebook {
+      display: inline-block;
+      text-decoration: none;
+      background: var(--red);
+      color: #ffffff;
+      font-weight: 700;
+      padding: 0.78rem 1.15rem;
+      border-radius: 10px;
+    }
+
+    .facebook:hover { background: #a80909; }
+
+    .facebook:focus-visible,
+    nav a:focus-visible,
+    .brand:focus-visible,
+    footer a:focus-visible {
+      outline: 2px solid var(--red);
+      outline-offset: 3px;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 2rem 0 2.5rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .footer-wrap {
+      width: min(1180px, 92%);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: var(--muted);
+      margin-left: 1rem;
+      font-weight: 600;
+    }
+
+    .footer-links a:hover { color: var(--red); }
+
+    @media (max-width: 640px) {
+      .header-wrap { min-height: 64px; }
+      main { padding: 40px 0 64px; }
+      .footer-links a:first-child { margin-left: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-wrap">
+      <a class="brand" href="/totalcan/">
+        <img src="/images/totalcan-logo.png" width="1398" height="1408" alt="TotalCan">
+      </a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="/">Inicio</a></li>
+          <li><a href="https://www.facebook.com/totalcan">Facebook</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <article class="card">
+        <img class="hero-logo" src="/images/totalcan-logo.png" width="1398" height="1408" alt="Logotipo de TotalCan: hotel, veterinaria y estética.">
+        <p class="eyebrow">Nombre comercial</p>
+        <h1>TotalCan</h1>
+        <p class="lead">Hotel para mascotas.</p>
+        <dl>
+          <div class="fact">
+            <dt>Qué es</dt>
+            <dd>TotalCan es un hotel para mascotas: hotel, veterinaria y estética.</dd>
+          </div>
+          <div class="fact">
+            <dt>Titular</dt>
+            <dd>Rafael Rodríguez Nadal, persona física.</dd>
+          </div>
+          <div class="fact">
+            <dt>Facebook</dt>
+            <dd><a href="https://www.facebook.com/totalcan">facebook.com/totalcan</a></dd>
+          </div>
+        </dl>
+        <a class="facebook" href="https://www.facebook.com/totalcan" rel="noopener noreferrer">Ver TotalCan en Facebook</a>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-wrap">
+      <p>TotalCan · Hotel para mascotas. Página publicada en redredsg.com.</p>
+      <div class="footer-links">
+        <a href="/">RedRed</a>
+        <a href="https://www.facebook.com/totalcan">Facebook</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
