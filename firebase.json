@@ -4,6 +4,7 @@
       "target": "default",
       "public": "public",
       "ignore": [
+        "redtpv-app/assets/assets/redpetvet25-*.json",
         "firebase.json",
         "**/node_modules/**"
       ],
@@ -39,6 +40,7 @@
       "target": "redredsg",
       "public": "public",
       "ignore": [
+        "redtpv-app/assets/assets/redpetvet25-*.json",
         "firebase.json",
         "**/node_modules/**"
       ],
@@ -176,6 +178,48 @@
           "source": "/coordinacion/**",
           "function": {
             "functionId": "cursorCoordinador",
+            "region": "us-central1"
+          }
+        },
+        {
+          "source": "/redpet-asistente",
+          "function": {
+            "functionId": "redpetAssistant",
+            "region": "us-central1"
+          }
+        },
+        {
+          "source": "/redpet-asistente/**",
+          "function": {
+            "functionId": "redpetAssistant",
+            "region": "us-central1"
+          }
+        },
+        {
+          "source": "/.well-known/oauth-authorization-server/redpet-asistente",
+          "function": {
+            "functionId": "redpetAssistant",
+            "region": "us-central1"
+          }
+        },
+        {
+          "source": "/.well-known/oauth-authorization-server/redpet-asistente/**",
+          "function": {
+            "functionId": "redpetAssistant",
+            "region": "us-central1"
+          }
+        },
+        {
+          "source": "/.well-known/oauth-protected-resource/redpet-asistente",
+          "function": {
+            "functionId": "redpetAssistant",
+            "region": "us-central1"
+          }
+        },
+        {
+          "source": "/.well-known/oauth-protected-resource/redpet-asistente/**",
+          "function": {
+            "functionId": "redpetAssistant",
             "region": "us-central1"
           }
         },
