@@ -1,0 +1,12 @@
+User-agent: *
+Disallow: /redvet-app
+Disallow: /redtpv-app
+Disallow: /asistente
+Disallow: /coordinacion
+Disallow: /redpet-asistente
+Disallow: /redmueble-asistente
+Disallow: /__/
+Disallow: /.well-known/
+Allow: /
+
+Sitemap: https://redredsg.com/sitemap.xml

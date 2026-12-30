@@ -1,10 +1,62 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Integrar RedVet en ChatGPT y Grok | RedRed</title>
-  <meta name="description" content="Conecta ChatGPT o Grok con RedVet para gestionar la agenda, los clientes y las consultas de tu clínica. Guía paso a paso y videoguía.">
+  <title>Cómo conectar RedVet con ChatGPT y Grok | Guía para clínicas</title>
+  <meta name="description" content="Conecta RedVet con ChatGPT o Grok para consultar la agenda veterinaria, revisar historiales y preparar citas. Incluye la URL del servidor MCP y ejemplos.">
+  <link rel="canonical" href="https://redredsg.com/redvet-chatgpt.html">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://redredsg.com/redvet-chatgpt.html#guia",
+      "url": "https://redredsg.com/redvet-chatgpt.html",
+      "name": "Cómo conectar RedVet con ChatGPT y Grok | Guía para clínicas",
+      "description": "Conecta RedVet con ChatGPT o Grok para consultar la agenda veterinaria, revisar historiales y preparar citas. Incluye la URL del servidor MCP y ejemplos.",
+      "inLanguage": "es-MX",
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://redredsg.com/#organizacion",
+        "name": "RedRedSG",
+        "url": "https://redredsg.com/"
+      },
+      "about": {
+        "@id": "https://redredsg.com/redvet.html#app"
+      },
+      "breadcrumb": {
+        "@id": "https://redredsg.com/redvet-chatgpt.html#ruta"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://redredsg.com/redvet-chatgpt.html#ruta",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "RedRedSG",
+          "item": "https://redredsg.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "RedVet",
+          "item": "https://redredsg.com/redvet.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Conectar ChatGPT y Grok",
+          "item": "https://redredsg.com/redvet-chatgpt.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
   <link rel="icon" href="images/logo-oficial.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -278,12 +330,27 @@
     }
   </style>
   <link rel="stylesheet" href="/css/site-header-scroll.css?v=20261205">
+<noscript><style>.tabs,.copy-hint,.copy-mark{display:none}.panel[hidden]{display:block!important}.panel::before{display:block;font-weight:800;margin-top:2rem}#panel-chatgpt::before{content:"ChatGPT"}#panel-grok::before{content:"Grok"}</style></noscript>
+<style>
+    .guia-ruta,.guia-atajos{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .8rem;font:600 .92rem/1.5 Inter,Arial,sans-serif}
+    .guia-ruta{margin:0 0 1.2rem;color:#475569}
+    .guia-ruta a,.guia-atajos a,.guia-faq a{color:#075995;text-decoration:underline;text-underline-offset:3px}
+    .guia-atajos{margin:1rem 0}
+    .guia-atajos a{background:#edf6ff;border:1px solid #c9e3fb;border-radius:1.3rem;padding:.45rem .9rem;text-decoration:none}
+    .guia-atajos a:hover,.guia-atajos a:focus{background:#dbeeff}
+    .guia-faq{margin:2rem 0;text-align:left}
+    .guia-faq details{padding:1rem 0;border-bottom:1px solid #ccdbe9}
+    .guia-faq summary{font-weight:700;cursor:pointer;color:#123b61}
+    .guia-faq p{margin:.65rem 0 0;line-height:1.65}
+    .guia-faq h2{font-size:1.45rem;font-weight:800}
+    [id]{scroll-margin-top:8rem}
+@media(max-width:620px){main [id]{scroll-margin-top:12rem}}</style>
 </head>
 <body>
   <header>
     <div class="header-wrap">
       <a href="/" class="brand">
-        <img class="brand-logo" src="branding/icons/redred/redred-logo-512w.png" alt="RedRed">
+        <img width="512" height="256" class="brand-logo" src="branding/icons/redred/redred-logo-512w.png" alt="RedRed">
       </a>
       <nav>
         <ul>
@@ -302,9 +369,10 @@
 
   <main>
     <div class="container">
-      <p class="brand-word"><span class="brand-red">Red</span><span class="brand-blue">Vet</span> en ChatGPT y Grok</p>
-      <h1>Gestiona tu clínica desde ChatGPT</h1>
-      <p class="lead">El vídeo es la guía de ChatGPT. Debajo eliges ChatGPT o Grok para ver los pasos.</p>
+      <nav class="guia-ruta" aria-label="Ruta de navegación"><a href="/">RedRedSG</a> / <a href="/redvet.html">RedVet</a> / <span aria-current="page">Conectar ChatGPT y Grok</span></nav>
+      <h1>Cómo conectar RedVet con ChatGPT y Grok</h1>
+      <p class="lead">Conecta la cuenta de tu clínica para consultar la agenda, buscar pacientes y preparar registros desde el chat. Puedes empezar con una pregunta que solo consulte datos.</p>
+      <div class="guia-atajos"><a href="#configurar">Configurar el conector</a><a href="#primera-prueba">Probar la agenda</a><a href="#can-do-title">Ver ejemplos</a><a href="#dudas">Resolver dudas</a></div>
 
       <div class="video-frame">
         <iframe
@@ -315,14 +383,14 @@
       </div>
       <a class="video-link" href="https://youtu.be/-Eo9efdSH5c" target="_blank" rel="noopener">Ver el vídeo en YouTube</a>
 
-      <div class="tabs" role="tablist" aria-label="Guía del asistente">
+      <div id="configurar" class="tabs" role="tablist" aria-label="Guía del asistente">
         <button class="tab" type="button" role="tab" id="tab-chatgpt" data-panel="chatgpt" aria-selected="true" aria-controls="panel-chatgpt">ChatGPT</button>
         <button class="tab" type="button" role="tab" id="tab-grok" data-panel="grok" aria-selected="false" aria-controls="panel-grok">Grok</button>
       </div>
 
       <div class="panel" id="panel-chatgpt" role="tabpanel" aria-labelledby="tab-chatgpt">
       <div class="intro">
-        <p class="lead">Hazlo en ChatGPT para escritorio. En el teléfono esta pantalla no sale.</p>
+        <p class="lead">Abre ChatGPT en una computadora. Las opciones disponibles dependen de tu cuenta y de los permisos del espacio de trabajo.</p>
         <p class="lead">Pulsa cada imagen para verla más grande.</p>
       </div>
       <div class="steps">
@@ -331,12 +399,12 @@
             <span class="num">1</span>
             <div>
               <h2>Abre Complementos</h2>
-              <p>Entra en Personalizar y después en Complementos.</p>
+              <p>Busca Complementos (Plugins) en ChatGPT. Si ves el menú Personalizar, puedes entrar desde ahí.</p>
             </div>
           </div>
           <div class="shots">
             <a href="/images/landing-nueva/chatgpt-paso-complementos.png" target="_blank" rel="noopener">
-              <img src="/images/landing-nueva/chatgpt-paso-complementos.png?v=20261120" alt="Menú Personalizar con Complementos señalado" width="1024" height="576">
+              <img loading="lazy" decoding="async" width="1024" height="576" src="/images/landing-nueva/chatgpt-paso-complementos.png?v=20261120" alt="Menú Personalizar con Complementos señalado">
             </a>
           </div>
         </article>
@@ -346,15 +414,15 @@
             <span class="num">2</span>
             <div>
               <h2>Añade el servidor</h2>
-              <p>Pulsa Añadir, arriba a la derecha, y elige Añadir servidor MCP personalizado.</p>
+              <p>Pulsa el botón + o Añadir y elige Añadir servidor MCP personalizado.</p>
             </div>
           </div>
           <div class="shots">
             <a href="/images/landing-nueva/chatgpt-paso-anadir.png" target="_blank" rel="noopener">
-              <img src="/images/landing-nueva/chatgpt-paso-anadir.png?v=20261120" alt="Botón Añadir en Complementos" width="1024" height="576">
+              <img loading="lazy" decoding="async" width="1024" height="576" src="/images/landing-nueva/chatgpt-paso-anadir.png?v=20261120" alt="Botón Añadir en Complementos">
             </a>
             <a href="/images/landing-nueva/chatgpt-paso-mcp.png" target="_blank" rel="noopener">
-              <img src="/images/landing-nueva/chatgpt-paso-mcp.png?v=20261120" alt="Opción Añadir servidor MCP personalizado" width="1024" height="576">
+              <img loading="lazy" decoding="async" width="1024" height="576" src="/images/landing-nueva/chatgpt-paso-mcp.png?v=20261120" alt="Opción Añadir servidor MCP personalizado">
             </a>
           </div>
         </article>
@@ -382,7 +450,7 @@
           </button>
           <div class="shots">
             <a href="/images/landing-nueva/chatgpt-paso-datos.png" target="_blank" rel="noopener">
-              <img src="/images/landing-nueva/chatgpt-paso-datos.png?v=20261120" alt="Formulario del servidor MCP con RedVet, la URL y OAuth" width="1024" height="576">
+              <img loading="lazy" decoding="async" width="1024" height="576" src="/images/landing-nueva/chatgpt-paso-datos.png?v=20261120" alt="Formulario del servidor MCP con RedVet, la URL y OAuth">
             </a>
           </div>
         </article>
@@ -392,7 +460,7 @@
             <span class="num">4</span>
             <div>
               <h2>Confirma en ChatGPT</h2>
-              <p>Marca Lo entiendo y quiero continuar y pulsa Crear como complemento.</p>
+              <p>Comprueba que la dirección pertenece a redredsg.com. Lee el aviso de permisos y, si estás de acuerdo, acepta y pulsa Crear como complemento.</p>
             </div>
           </div>
         </article>
@@ -412,7 +480,7 @@
             <span class="num">6</span>
             <div>
               <h2>Entra con tu nombre</h2>
-              <p>Abre un chat nuevo, di quién eres y escribe el NIP. Desde ahí puedes pedir la agenda o una consulta.</p>
+              <p>Abre un chat nuevo con RedVet. Identifícate con tu perfil cuando el conector lo solicite. Si trabajas en varias sedes, elige la que vas a consultar.</p>
             </div>
           </div>
         </article>
@@ -421,7 +489,7 @@
 
       <div class="panel" id="panel-grok" role="tabpanel" aria-labelledby="tab-grok" hidden>
       <div class="intro">
-        <p class="lead">Hazlo en grok.com, desde el navegador. Sirve con una cuenta gratuita.</p>
+        <p class="lead">Abre grok.com en el navegador y comprueba si tu cuenta permite añadir servidores MCP.</p>
         <p class="lead">Pulsa cada imagen para verla más grande.</p>
       </div>
       <div class="steps">
@@ -435,7 +503,7 @@
           </div>
           <div class="shots">
             <a href="/images/landing-nueva/grok-paso-configuracion.png" target="_blank" rel="noopener">
-              <img src="/images/landing-nueva/grok-paso-configuracion.png?v=20261126" alt="Menú del perfil de Grok con Configuración señalado" width="1536" height="797">
+              <img loading="lazy" decoding="async" width="1536" height="797" src="/images/landing-nueva/grok-paso-configuracion.png?v=20261126" alt="Menú del perfil de Grok con Configuración señalado">
             </a>
           </div>
         </article>
@@ -450,7 +518,7 @@
           </div>
           <div class="shots">
             <a href="/images/landing-nueva/grok-paso-connect.png" target="_blank" rel="noopener">
-              <img src="/images/landing-nueva/grok-paso-connect.png?v=20261126" alt="Connect Apps con el botón Add a custom connector" width="1107" height="568">
+              <img loading="lazy" decoding="async" width="1107" height="568" src="/images/landing-nueva/grok-paso-connect.png?v=20261126" alt="Connect Apps con el botón Add a custom connector">
             </a>
           </div>
         </article>
@@ -478,7 +546,7 @@
           </button>
           <div class="shots">
             <a href="/images/landing-nueva/grok-paso-datos.png" target="_blank" rel="noopener">
-              <img src="/images/landing-nueva/grok-paso-datos.png?v=20261126" alt="Formulario de Grok con el nombre RedVet y la URL del servidor" width="855" height="606">
+              <img loading="lazy" decoding="async" width="855" height="606" src="/images/landing-nueva/grok-paso-datos.png?v=20261126" alt="Formulario de Grok con el nombre RedVet y la URL del servidor">
             </a>
           </div>
         </article>
@@ -493,7 +561,7 @@
           </div>
           <div class="shots portrait">
             <a href="/images/landing-nueva/grok-paso-login.png" target="_blank" rel="noopener">
-              <img src="/images/landing-nueva/grok-paso-login.png?v=20261126" alt="Inicio de sesión de RedVet para autorizar Grok" width="603" height="812">
+              <img loading="lazy" decoding="async" width="603" height="812" src="/images/landing-nueva/grok-paso-login.png?v=20261126" alt="Inicio de sesión de RedVet para autorizar Grok">
             </a>
           </div>
         </article>
@@ -503,12 +571,12 @@
             <span class="num">5</span>
             <div>
               <h2>Entra con tu nombre</h2>
-              <p>Abre un chat y escribe: Hola, quiero usar el conector de RedVet. Si te pide identificarte, di tu nombre y el NIP. No compartas el NIP.</p>
+              <p>Abre un chat y pide usar RedVet. Identifícate con tu perfil cuando el conector lo solicite y elige la sede si corresponde.</p>
             </div>
           </div>
           <div class="shots">
             <a href="/images/landing-nueva/grok-paso-sesion.png" target="_blank" rel="noopener">
-              <img src="/images/landing-nueva/grok-paso-sesion.png?v=20261126" alt="Grok confirma que el conector de RedVet está disponible" width="945" height="435">
+              <img loading="lazy" decoding="async" width="945" height="435" src="/images/landing-nueva/grok-paso-sesion.png?v=20261126" alt="Grok confirma que el conector de RedVet está disponible">
             </a>
           </div>
         </article>
@@ -523,13 +591,19 @@
           </div>
           <div class="shots">
             <a href="/images/landing-nueva/grok-paso-agenda.png" target="_blank" rel="noopener">
-              <img src="/images/landing-nueva/grok-paso-agenda.png?v=20261126" alt="Grok muestra la agenda del día siguiente, con los datos de las citas ocultos" width="935" height="575">
+              <img loading="lazy" decoding="async" width="935" height="575" src="/images/landing-nueva/grok-paso-agenda.png?v=20261126" alt="Grok muestra la agenda del día siguiente, con los datos de las citas ocultos">
             </a>
           </div>
         </article>
       </div>
       </div>
 
+      <section class="notes" id="primera-prueba">
+        <h2>Primera prueba con la agenda veterinaria</h2>
+        <p>En el chat conectado, escribe «¿Qué citas tengo mañana en esta sede? Solo quiero consultar la agenda».</p>
+        <p>Compara el día, la sede y la primera hora con la agenda de RedVet. Si la lista está vacía, prueba una fecha en la que ya tengas citas. Los recordatorios de vacunas se consultan aparte.</p>
+        <p>Para preparar una cita, prueba con un caso ficticio en una cuenta de pruebas. «Prepara una consulta para Luna el viernes a las 10 y muéstrame el resumen». Verifica la mascota, la fecha y el responsable antes de confirmar.</p>
+      </section>
       <section class="can-do" aria-labelledby="can-do-title">
         <h2 id="can-do-title">Qué puedes hacer con RedVet</h2>
         <p class="can-lead">Con el conector puedes gestionar la clínica escribiendo o hablando. RedVet enseña un resumen y espera tu confirmación antes de guardar.</p>
@@ -538,7 +612,7 @@
           <h3>Pacientes e historial clínico</h3>
           <ul>
             <li>
-              <strong>Buscar pacientes y consultar su historial.</strong> Localiza mascotas por nombre o por el nombre del propietario, y resume la última consulta, las vacunas y las desparasitaciones.
+              <strong>Buscar pacientes y consultar su historial.</strong> Busca por nombre de mascota y usa el nombre del propietario para distinguir coincidencias, y resume la última consulta, las vacunas y las desparasitaciones.
               <span class="example">Ejemplo: «Busca a Luna y dime cuál fue su última consulta, vacuna y desparasitación».</span>
             </li>
             <li>
@@ -560,7 +634,7 @@
               <span class="example">Ejemplo: «¿Qué debería explorar?»; «Dame tres posibles diagnósticos»; «Sugiere tratamientos para el diagnóstico elegido».</span>
             </li>
             <li>
-              <strong>Registrar pruebas diagnósticas.</strong> Guarda el tipo de prueba, la interpretación y las recomendaciones. Las fotos y los PDF se adjuntan desde la app de RedVet.
+              <strong>Registrar pruebas diagnósticas.</strong> Guarda el tipo de prueba, la interpretación y las recomendaciones. Comprueba los adjuntos antes de confirmar.
               <span class="example">Ejemplo: «Registra esta radiografía con la siguiente interpretación y recomendaciones».</span>
             </li>
             <li>
@@ -622,11 +696,18 @@
 
         <div class="notes">
           <p><strong>Antes de guardar.</strong> RedVet muestra el resumen de cada alta, cambio o registro y pide confirmación. Algunas funciones dependen del permiso del usuario y de la sede elegida.</p>
-          <p><strong>Imágenes y documentos.</strong> Puedes pedir que lea una foto o un informe y prepare el registro. El conector no adjunta la foto, la radiografía ni el PDF al expediente: esos archivos se cargan desde RedVet.</p>
+          <p><strong>Imágenes y documentos.</strong> Puedes pedir que lea una foto o un informe y prepare el registro. Leer una imagen en el chat no garantiza que quede adjunta al expediente. Si el resumen de la prueba ofrece un enlace de carga, úsalo antes de confirmar. También puedes gestionar el archivo en RedVet.</p>
           <p><strong>Criterio clínico.</strong> Revisa los datos, las dosis y los tratamientos. Las sugerencias ayudan al veterinario y no sustituyen su juicio. No compartas el NIP.</p>
           <p><strong>Sesión.</strong> Cuando entras con tu nombre y el NIP, la sesión sigue activa 30 días.</p>
         </div>
       </section>
+      <section class="guia-faq" id="dudas">
+        <h2>Preguntas sobre la conexión</h2>
+        <details><summary>¿Qué hago si no aparece la opción de añadir un servidor?</summary><p>Comprueba qué cuenta y espacio de trabajo estás usando. En un equipo puede hacer falta que el administrador habilite el acceso. Consulta la <a href="https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt">guía oficial de OpenAI</a>.</p></details>
+        <details><summary>¿Por qué puedo ver la agenda pero no guardar una consulta?</summary><p>RedVet comprueba los permisos de cada perfil para cada tarea. Revisa la sede y pide al administrador de la clínica que compruebe tu permiso clínico y el estado de verificación.</p></details>
+        <details><summary>¿Qué información puedo usar en el chat?</summary><p>Respeta las autorizaciones del propietario y el <a href="/privacy.html">aviso de privacidad</a>. Los datos que consultes pueden quedar en el servicio del asistente. Evita copiar teléfonos, direcciones o credenciales. Para practicar, utiliza datos ficticios.</p></details>
+      </section>
+      <div class="guia-atajos"><a href="/redvet.html">Conocer RedVet</a><a href="/redvet-guia.html">Manual de la clínica</a><a href="/redpet-guia.html#gestion-clinicas">Cómo autoriza el propietario</a></div>
     </div>
   </main>
 

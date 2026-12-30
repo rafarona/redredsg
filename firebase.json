@@ -168,16 +168,44 @@
       ],
       "rewrites": [
         {
-          "source": "/coordinacion",
-          "function": {
-            "functionId": "cursorCoordinador",
+          "source": "/redmueble-asistente",
+          "run": {
+            "serviceId": "redmueble-gateway",
             "region": "us-central1"
           }
         },
         {
-          "source": "/coordinacion/**",
-          "function": {
-            "functionId": "cursorCoordinador",
+          "source": "/redmueble-asistente/**",
+          "run": {
+            "serviceId": "redmueble-gateway",
+            "region": "us-central1"
+          }
+        },
+        {
+          "source": "/.well-known/oauth-authorization-server/redmueble-asistente",
+          "run": {
+            "serviceId": "redmueble-gateway",
+            "region": "us-central1"
+          }
+        },
+        {
+          "source": "/.well-known/oauth-authorization-server/redmueble-asistente/**",
+          "run": {
+            "serviceId": "redmueble-gateway",
+            "region": "us-central1"
+          }
+        },
+        {
+          "source": "/.well-known/oauth-protected-resource/redmueble-asistente",
+          "run": {
+            "serviceId": "redmueble-gateway",
+            "region": "us-central1"
+          }
+        },
+        {
+          "source": "/.well-known/oauth-protected-resource/redmueble-asistente/**",
+          "run": {
+            "serviceId": "redmueble-gateway",
             "region": "us-central1"
           }
         },
@@ -220,6 +248,20 @@
           "source": "/.well-known/oauth-protected-resource/redpet-asistente/**",
           "function": {
             "functionId": "redpetAssistant",
+            "region": "us-central1"
+          }
+        },
+        {
+          "source": "/coordinacion",
+          "function": {
+            "functionId": "cursorCoordinador",
+            "region": "us-central1"
+          }
+        },
+        {
+          "source": "/coordinacion/**",
+          "function": {
+            "functionId": "cursorCoordinador",
             "region": "us-central1"
           }
         },

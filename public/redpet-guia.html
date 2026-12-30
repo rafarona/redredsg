@@ -1,9 +1,62 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Manual de Usuario de RedPet</title>
+    <title>Cartilla digital de vacunas y recordatorios | Guía de RedPet</title>
+  <meta name="description" content="Aprende a escanear la cartilla de vacunas de tu mascota, consultar recordatorios y elegir qué clínicas veterinarias pueden ver su historial en RedPet.">
+  <link rel="canonical" href="https://redredsg.com/redpet-guia.html">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://redredsg.com/redpet-guia.html#guia",
+      "url": "https://redredsg.com/redpet-guia.html",
+      "name": "Cartilla digital de vacunas y recordatorios | Guía de RedPet",
+      "description": "Aprende a escanear la cartilla de vacunas de tu mascota, consultar recordatorios y elegir qué clínicas veterinarias pueden ver su historial en RedPet.",
+      "inLanguage": "es-MX",
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://redredsg.com/#organizacion",
+        "name": "RedRedSG",
+        "url": "https://redredsg.com/"
+      },
+      "about": {
+        "@id": "https://redredsg.com/redpet.html#app"
+      },
+      "breadcrumb": {
+        "@id": "https://redredsg.com/redpet-guia.html#ruta"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://redredsg.com/redpet-guia.html#ruta",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "RedRedSG",
+          "item": "https://redredsg.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "RedPet",
+          "item": "https://redredsg.com/redpet.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Guía de la cartilla digital",
+          "item": "https://redredsg.com/redpet-guia.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
     <link rel="icon" href="images/logo-oficial.png" type="image/png">
     <!-- Carga de Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -412,6 +465,29 @@
 
   </style>
   <link rel="stylesheet" href="/css/site-header-scroll.css?v=20261205">
+<style>
+    .guia-ruta,.guia-atajos{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .8rem;font:600 .92rem/1.5 Inter,Arial,sans-serif}
+    .guia-ruta{margin:0 0 1.2rem;color:#475569}
+    .guia-ruta a,.guia-atajos a,.guia-faq a{color:#075995;text-decoration:underline;text-underline-offset:3px}
+    .guia-atajos{margin:1rem 0}
+    .guia-atajos a{background:#edf6ff;border:1px solid #c9e3fb;border-radius:1.3rem;padding:.45rem .9rem;text-decoration:none}
+    .guia-atajos a:hover,.guia-atajos a:focus{background:#dbeeff}
+    .guia-faq{margin:2rem 0;text-align:left}
+    .guia-faq details{padding:1rem 0;border-bottom:1px solid #ccdbe9}
+    .guia-faq summary{font-weight:700;cursor:pointer;color:#123b61}
+    .guia-faq p{margin:.65rem 0 0;line-height:1.65}
+    .guia-faq h2{font-size:1.45rem;font-weight:800}
+    [id]{scroll-margin-top:8rem}
+ .guia-pasos{list-style:decimal;padding-left:1.4rem;line-height:1.65}.guia-pasos li{margin:.55rem 0}
+    .cards{max-width:56rem;margin:auto;padding:clamp(1rem,3vw,2rem);box-sizing:border-box}
+    .cards h1{font-size:clamp(1.85rem,4vw,2.8rem);line-height:1.13;font-weight:800}
+    .cards h2,.cards h3{line-height:1.25}
+    .cards .reveal{opacity:1;transform:none}
+    .cards .two-col>div{min-width:0}
+    .cards .two-col>div:first-child{width:100%;max-width:280px;align-self:center}.cards main{display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem}.cards main>*{min-width:0}
+    .cards .guia-atajos a{color:#075995}
+    .cards .guia-atajos{justify-content:center}
+    </style>
 </head>
 <body class="p-0 sm:p-0">
 
@@ -419,7 +495,7 @@
       <header>
     <div class="container header-wrap">
       <a href="/" class="brand">
-        <img class="brand-logo" src="/branding/icons/redred/redred-logo-512w.png" alt="RedRed">
+        <img width="512" height="256" class="brand-logo" src="/branding/icons/redred/redred-logo-512w.png" alt="RedRed">
       </a>
       <nav>
         <ul>
@@ -437,15 +513,17 @@
 
     <div class="max-w-4xl mx-auto p-4 sm:p-8 cards">
 
-        <!-- CABECERA PRINCIPAL -->
+        <main>
+        <nav class="guia-ruta" aria-label="Ruta de navegación"><a href="/">RedRedSG</a> / <a href="/redpet.html">RedPet</a> / <span aria-current="page">Guía de la cartilla digital</span></nav>
         <div class="text-center mb-8">
-            <h1 class="text-4xl sm:text-5xl font-extrabold"><span>Manual de Usuario de </span><span style="color: var(--brand-red);">Red</span><span style="color: var(--brand-blue);">Pet</span></h1>
-            <p class="text-lg text-gray-600">La salud de tu mascota, en la palma de tu mano.</p>
+            <h1>Cómo llevar la cartilla de vacunas de tu mascota con <span style="color:#bf1622">Red</span><span style="color:#126ab0">Pet</span></h1>
+            <p class="text-lg text-gray-600">Elige una mascota para guardar sus vacunas, revisar las próximas fechas y compartir su historial con la clínica que autorices.</p>
+            <div class="guia-atajos"><a href="#escanear-vacunas">Escanear cartilla</a><a href="#recordatorios">Ver recordatorios</a><a href="#gestion-clinicas">Autorizar una clínica</a><a href="#dudas">Resolver dudas</a></div>
         </div>
 
         <!-- INTRODUCCIÓN -->
         <div class="section-container">
-            <p class="mb-4">¡Hola! <strong>RedPet</strong> es la aplicación diseñada para que tengas acceso total y control sobre la información de salud de tus mascotas. Conecta con tu clínica veterinaria, consulta el historial médico en cualquier momento y nunca olvides una cita importante. RedPet es el complemento perfecto de <strong>RedVet</strong>, la plataforma que usa tu veterinario.</p>
+            <p class="mb-4">Puedes empezar aunque tu veterinario todavía no use RedVet. Crea una ficha para cada mascota y registra las atenciones que ya tengas documentadas. Si es tu primera visita, consulta <a href="/redpet.html"><u>dónde descargar RedPet</u></a>.</p>
         </div>
 
         <!-- TABLA DE CONTENIDO (ÍNDICE) -->
@@ -478,6 +556,7 @@
                     <ul class="ml-4 list-disc space-y-1 mt-1 text-sm">
                         <li><a href="#ver-historial" class="hover:text-[#1d89e4]">Consultando el Historial</a></li>
                         <li><a href="#tipos-registros" class="hover:text-[#1d89e4]">Tipos de Registros</a></li>
+                        <li><a href="#escanear-vacunas">Escanear una cartilla de vacunas</a></li>
                     </ul>
                 </li>
                 <li><a href="#herramientas-diarias" class="font-semibold hover:text-[#1d89e4] transition duration-150">5. Herramientas del Día a Día</a>
@@ -518,11 +597,11 @@
             <ul class="list-disc ml-6 space-y-3 text-gray-700">
                 <li>
                     <p class="font-semibold">Autorización Segura:</p>
-                    <p>Comparte el historial de tu mascota con cualquier clínica de la red RedVet de forma fácil y segura escaneando un código QR.</p>
+                    <p>Muestra tu QR a la clínica y revisa las autorizaciones desde RedPet.</p>
                 </li>
                 <li>
                     <p class="font-semibold">Comunicación Fluida:</p>
-                    <p>Facilita el trabajo del veterinario, permitiéndole tener toda la información necesaria para un diagnóstico preciso desde la primera visita.</p>
+                    <p>Las fechas y los antecedentes disponibles ayudan al veterinario a preparar la consulta.</p>
                 </li>
             </ul>
             
@@ -546,7 +625,7 @@
 
             <h3 id="acceso-y-seguridad" class="text-2xl font-bold mb-3">2.1. Acceso y Seguridad</h3>
             <div class="card two-col reverse">
-                <div><img src="images/RedPet/login.jpeg" alt="Pantalla de inicio de sesión de RedPet" class="phone-shot"></div>
+                <div><img loading="lazy" decoding="async" width="610" height="1356" src="images/RedPet/login.jpeg" alt="Pantalla de inicio de sesión de RedPet" class="phone-shot"></div>
                 <div>
                     <h4 class="text-xl font-semibold mb-2">Registro e Inicio de Sesión</h4>
                     <ul class="list-disc ml-6 space-y-1 text-gray-700">
@@ -560,7 +639,7 @@
 
             <h3 id="configuracion-perfil" class="text-2xl font-bold mt-6 mb-3">2.2. Configura tu Perfil</h3>
             <div class="card two-col">
-                 <div><img src="images/RedPet/miperfil.jpeg" alt="Pantalla Mi Perfil" class="phone-shot"></div>
+                 <div><img loading="lazy" decoding="async" width="610" height="1356" src="images/RedPet/miperfil.jpeg" alt="Pantalla Mi Perfil" class="phone-shot"></div>
                 <div>
                     <p class="text-gray-700">Ve al <strong>Menú Lateral → Mi Perfil</strong> para completar tu información personal. Mantener tus datos actualizados es importante para que la clínica pueda contactarte.</p>
                     </div>
@@ -574,7 +653,7 @@
 
             <h3 id="pantalla-principal" class="text-2xl font-bold mb-3">3.1. Pantalla Principal: Mis Mascotas</h3>
             <div class="card two-col reverse">
-                <div><img src="images/RedPet/home.jpeg" alt="Pantalla principal Mis Mascotas" class="phone-shot"></div>
+                <div><img loading="lazy" decoding="async" width="610" height="1356" src="images/RedPet/home.jpeg" alt="Pantalla principal Mis Mascotas" class="phone-shot"></div>
                 <div>
                     <p class="text-gray-700">Esta es la primera pantalla que verás al entrar. Desde aquí puedes:</p>
                      <ul class="list-disc ml-6 space-y-1 text-gray-700 mt-2">
@@ -588,7 +667,7 @@
 
             <h3 id="anadir-mascota" class="text-2xl font-bold mt-6 mb-3">3.2. Añadir una Nueva Mascota</h3>
              <div class="card two-col">
-                <div><img src="images/RedPet/crearmascota.jpeg" alt="Añadir nueva mascota" class="phone-shot"></div>
+                <div><img loading="lazy" decoding="async" width="610" height="1356" src="images/RedPet/crearmascota.jpeg" alt="Añadir nueva mascota" class="phone-shot"></div>
                 <div>
                      <h4 class="text-xl font-semibold mb-2">Ficha de Registro</h4>
                     <p class="text-gray-700">Al añadir una mascota, completa su información básica como nombre, especie, raza, fecha de nacimiento y una foto. ¡Mientras más completa esté la ficha, mejor!</p>
@@ -603,7 +682,7 @@
             
             <h3 id="ver-historial" class="text-2xl font-bold mb-3">4.1. Consultando el Historial</h3>
             <div class="card two-col">
-                <div><img src="images/RedPet/historial.jpeg" alt="Historial médico de la mascota" class="phone-shot"></div>
+                <div><img loading="lazy" decoding="async" width="610" height="1356" src="images/RedPet/historial.jpeg" alt="Historial médico de la mascota" class="phone-shot"></div>
                 <div>
                     <p class="text-gray-700">Desde la ficha de tu mascota, pulsa en <strong>Ver historial</strong>. Verás una línea de tiempo con todos los registros. Usa las pestañas (Consulta, Vacuna, Desp., etc.) para filtrar por tipo de evento y pulsa en cada uno para ver los detalles completos.</p>
                 </div>
@@ -611,7 +690,7 @@
 
             <h3 id="tipos-registros" class="text-2xl font-bold mt-6 mb-3">4.2. Tipos de Registros</h3>
             <div class="card two-col reverse">
-                <div><img src="images/RedPet/consulta.jpeg" alt="Detalle de una consulta" class="phone-shot"></div>
+                <div><img loading="lazy" decoding="async" width="610" height="1356" src="images/RedPet/consulta.jpeg" alt="Detalle de una consulta" class="phone-shot"></div>
                 <div>
                     <p class="text-gray-700 mb-2">Podrás ver información detallada de:</p>
                     <ul class="list-disc ml-6 space-y-1">
@@ -622,8 +701,18 @@
                     </ul>
                 </div>
             </div>
+            <h3 id="escanear-vacunas" class="text-2xl font-bold mt-6 mb-3">4.3. Cómo escanear una cartilla de vacunas</h3>
+            <div class="card">
+                <ol class="guia-pasos">
+                    <li>Con conexión a internet, abre <strong>Mis mascotas</strong>. Comprueba el nombre de la mascota y pulsa <strong>Escanear vacunas</strong> si está disponible.</li>
+                    <li>Toma una foto o elige una de la galería. Incluye las cuatro esquinas de la hoja con las vacunas más recientes, sin reflejos ni dedos sobre las fechas.</li>
+                    <li>Compara los datos que RedPet ha leído con la cartilla original. Revisa la vacuna, la fecha y el lote. Si algo es ilegible, consúltalo con tu clínica antes de guardarlo.</li>
+                    <li>Comprueba en <strong>Ver historial</strong> que la vacuna no esté registrada ya. Guarda el registro una sola vez y revisa la ficha de la mascota.</li>
+                </ol>
+                <p>Si el escaneo no reconoce la hoja, prueba otra foto con luz uniforme. Si alcanzaste el límite de escaneos, puedes usar <strong>Añadir registro</strong> para introducir los datos a mano.</p>
+            </div>
         </div>
-        
+
         <!-- SECCIÓN 5: HERRAMIENTAS DEL DÍA A DÍA -->
         <div id="herramientas-diarias" class="section-container reveal stack">
             <h2 class="text-3xl font-extrabold">5. Herramientas del Día a Día</h2>
@@ -631,7 +720,7 @@
             
             <h3 id="finanzas" class="text-2xl font-bold mb-3">5.1. Mis Finanzas</h3>
              <div class="card two-col">
-                <div><img src="images/RedPet/finanzas.jpeg" alt="Sección de Finanzas" class="phone-shot"></div>
+                <div><img loading="lazy" decoding="async" width="610" height="1356" src="images/RedPet/finanzas.jpeg" alt="Sección de Finanzas" class="phone-shot"></div>
                 <div>
                     <p class="text-gray-700 mb-2">En <strong>Menú Lateral → Finanzas</strong>, puedes llevar un control de los gastos veterinarios. Revisa el detalle de cada ticket, los pagos que has realizado y si tienes algún saldo pendiente con la clínica.</p>
                 </div>
@@ -639,7 +728,7 @@
 
             <h3 id="recordatorios" class="text-2xl font-bold mt-6 mb-3">5.2. Recordatorios</h3>
             <div class="card two-col reverse">
-                <div><img src="images/RedPet/notificaciones.jpeg" alt="Pantalla de Recordatorios" class="phone-shot"></div>
+                <div><img loading="lazy" decoding="async" width="610" height="1356" src="images/RedPet/notificaciones.jpeg" alt="Pantalla de Recordatorios" class="phone-shot"></div>
                 <div>
                     <p class="text-gray-700 mb-2">En <strong>Menú Lateral → Recordatorios</strong>, encontrarás una lista de las próximas citas, vacunas o desparasitaciones que tu veterinario haya agendado, para que no se te pase ninguna fecha importante.</p>
                 </div>
@@ -647,9 +736,9 @@
 
             <h3 id="gestion-clinicas" class="text-2xl font-bold mt-6 mb-3">5.3. Gestión de Clínicas</h3>
             <div class="card two-col">
-                <div><img src="images/RedPet/clinicas.jpeg" alt="Gestión de Clínicas" class="phone-shot"></div>
+                <div><img loading="lazy" decoding="async" width="610" height="1356" src="images/RedPet/clinicas.jpeg" alt="Gestión de Clínicas" class="phone-shot"></div>
                 <div>
-                    <p class="text-gray-700">En <strong>Menú Lateral → Clínicas</strong>, puedes buscar clínicas veterinarias dentro de la red RedVet y autorizarlas para que puedan ver el historial medico de tus mascotas y asi, aunque sea la primera vez que vas a ese veterinario, tendra acceso a todo el historial para dar un diagnostico mas certero.</p>
+                    <p class="text-gray-700">En <strong>Menú lateral → Clínicas</strong>, busca tu clínica y comprueba el nombre antes de autorizarla. Desde esa misma sección puedes revisar las clínicas autorizadas y revocar su acceso. Consulta el <a href="/privacy.html"><u>aviso de privacidad</u></a> para conocer el uso de los datos.</p>
                 </div>
             </div>
         </div>
@@ -661,15 +750,15 @@
 
             <h3 id="id-qr" class="text-2xl font-bold mb-3">6.1. Mi ID y QR</h3>
             <div class="card two-col">
-                <div><img src="images/RedPet/miidyqr.jpeg" alt="Pantalla de ID y QR" class="phone-shot"></div>
+                <div><img loading="lazy" decoding="async" width="610" height="1356" src="images/RedPet/miidyqr.jpeg" alt="Pantalla de ID y QR" class="phone-shot"></div>
                 <div>
-                    <p class="text-gray-700 mb-2">En el <strong>Menú Lateral</strong>, accede a tu código QR personal. Este es el código que debes mostrar en una nueva clínica para que puedan escanearlo y acceder al historial de tu mascota al instante.</p>
+                    <p class="text-gray-700 mb-2">Abre <strong>Mi ID y QR</strong> y muestra el código solo al personal de la clínica que quieras vincular. Evita publicar capturas del código y comprueba después tus autorizaciones en Clínicas.</p>
                 </div>
             </div>
 
             <h3 id="configuracion-cuenta" class="text-2xl font-bold mt-6 mb-3">6.2. Configuración de la Cuenta</h3>
             <div class="card two-col reverse">
-                <div><img src="images/RedPet/ajustes.jpeg" alt="Pantalla de Ajustes" class="phone-shot"></div>
+                <div><img loading="lazy" decoding="async" width="610" height="1356" src="images/RedPet/ajustes.jpeg" alt="Pantalla de Ajustes" class="phone-shot"></div>
                 <div>
                     <p class="text-gray-700 mb-2">En <strong>Menú Lateral → Ajustes</strong>, puedes:</p>
                      <ul class="list-disc ml-6 space-y-1">
@@ -682,13 +771,20 @@
 
             <h3 id="ayuda" class="text-2xl font-bold mt-6 mb-3">6.3. Centro de Ayuda</h3>
             <div class="card two-col">
-                <div><img src="images/RedPet/ayuda.jpeg" alt="Pantalla de Ayuda" class="phone-shot"></div>
+                <div><img loading="lazy" decoding="async" width="610" height="1356" src="images/RedPet/ayuda.jpeg" alt="Pantalla de Ayuda" class="phone-shot"></div>
                 <div>
                     <p class="text-gray-700">Si tienes dudas, ve a <strong>Menú Lateral → Ayuda</strong> para acceder a este manual, contactarnos por WhatsApp o conocer más sobre el ecosistema RedRed.</p>
                 </div>
             </div>
         </div>
 
+        <section id="dudas" class="section-container guia-faq">
+            <h2>Preguntas sobre la cartilla digital</h2>
+            <details><summary>¿Puedo llevar la cartilla de dos mascotas?</summary><p>Sí. Cada mascota tiene su propia ficha. Antes de escanear otra cartilla, vuelve a Mis mascotas y selecciona la que corresponda.</p></details>
+            <details><summary>¿Por qué una vacuna aparece en el historial pero no en recordatorios?</summary><p>El historial indica qué se registró. Los recordatorios corresponden a próximas fechas. Revisa si se programó una próxima visita y confirma la fecha con tu clínica.</p></details>
+            <details><summary>¿Qué hago si cambio de veterinario?</summary><p>Revisa los permisos de la clínica anterior y autoriza a la nueva si utiliza <a href="/redvet.html">RedVet</a>. Si tu mascota ya está registrada, comprueba la vinculación antes de crear otra ficha. Si tienes dudas, contacta con <a href="/soporte-redpet.html">soporte de RedPet</a>.</p></details>
+        </section>
+        </main>
           <footer>
     <div class="container footer-wrap">
       <p>&copy; 2026 <span class="brand-word brand-redred-a">Red</span><span class="brand-word brand-redred-b">Red</span>. Todos los derechos reservados.</p>

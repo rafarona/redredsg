@@ -1,10 +1,58 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Errores típicos en la gestión de stock veterinario y cómo evitarlos | RedRed SG</title>
-    <meta name="description" content="Análisis de los errores más frecuentes en la gestión de stock en clínicas veterinarias y recomendaciones prácticas para evitarlos con ayuda de la tecnología.">
+    <title>Inventario veterinario con plantilla de control de stock | RedVet</title>
+    <meta name="description" content="Descarga una plantilla CSV de inventario veterinario. Compara las existencias con el conteo físico y calcula cuánto pedir por producto y sede.">
+    <link rel="canonical" href="https://redredsg.com/articulo-errores-gestion-stock-veterinario.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://redredsg.com/articulo-errores-gestion-stock-veterinario.html#articulo",
+      "headline": "Cómo controlar el inventario de una clínica veterinaria",
+      "description": "Descarga una plantilla CSV de inventario veterinario. Compara las existencias con el conteo físico y calcula cuánto pedir por producto y sede.",
+      "inLanguage": "es-MX",
+      "mainEntityOfPage": "https://redredsg.com/articulo-errores-gestion-stock-veterinario.html",
+      "publisher": {
+        "@id": "https://redredsg.com/#organizacion",
+        "@type": "Organization",
+        "name": "RedRedSG",
+        "url": "https://redredsg.com/"
+      },
+      "about": {
+        "@id": "https://redredsg.com/redvet.html#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "RedRedSG",
+          "item": "https://redredsg.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "RedVet",
+          "item": "https://redredsg.com/redvet.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cómo controlar el inventario de una clínica veterinaria",
+          "item": "https://redredsg.com/articulo-errores-gestion-stock-veterinario.html"
+        }
+      ]
+    }
+  ]
+}
+    </script>
     <link rel="icon" href="images/logo-oficial.png" type="image/png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <style>
@@ -365,6 +413,50 @@
 
   </style>
   <link rel="stylesheet" href="/css/site-header-scroll.css?v=20261205">
+<style>
+.rr-list{--tone:#095c91;--pale:#edf7ff;--ink:#102a43;color:var(--ink);margin:1.7rem 0 2.2rem;border:1px solid #c7ddeb;background:white;border-radius:20px;overflow:hidden;scroll-margin-top:10rem;box-shadow:0 9px 25px #12375709}
+.rr-list .rr-head{background:var(--pale);padding:1.4rem clamp(1rem,4vw,2rem)}
+.rr-list .rr-head h2{color:var(--ink);font-size:clamp(1.35rem,3.4vw,1.85rem);margin:.35rem 0;line-height:1.2;letter-spacing:-.025em}
+.rr-list .rr-tag{font-size:.8rem;text-transform:uppercase;letter-spacing:.09em;color:var(--tone);font-weight:800}
+.rr-list p,.rr-list label,.rr-list output{font-size:1rem;line-height:1.55;text-align:left;color:var(--ink);margin:0}
+.rr-list .rr-body{padding:0 clamp(1rem,4vw,2rem) 1.4rem}
+.rr-list .rr-row{cursor:pointer;display:flex;align-items:flex-start;gap:.8rem;border-bottom:1px solid #dbe5ea;padding:.9rem 0}
+.rr-list .rr-row strong{display:block}
+.rr-list input[type=checkbox]{flex:none;accent-color:var(--tone);width:20px;height:20px;margin-top:.17rem}
+.rr-list .rr-row:has(:checked) strong{color:#056947}
+.rr-list .rr-note{margin:1rem 0;color:#39536a}
+.rr-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem 1rem}
+.rr-list button,.rr-list .rr-download{font:inherit;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;text-decoration:none;background:var(--tone);color:white;padding:.65rem 1rem;min-height:44px;font-size:.97rem;font-weight:700;border:0;border-radius:10px;text-align:center}
+.rr-list .rr-download{margin-top:.9rem}
+.rr-list .rr-reset{background:transparent;color:var(--tone);text-decoration:underline}
+.rr-list [hidden]{display:none!important}
+.rr-list .rr-links{border-top:1px solid #dae6ee;padding-top:1rem;margin-top:1rem}
+.rr-list .rr-links a,.rr-path a{color:var(--tone,#095c91);font-size:.96rem;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.rr-list .rr-calc{background:#f6f9fc;border-radius:12px;padding:1rem;margin:1.2rem 0}
+.rr-list .rr-calc h3{margin:0 0 .5rem;color:var(--ink);font-size:1.2rem}
+.rr-numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:.8rem;margin:.9rem 0}
+.rr-numbers input{display:block;font:inherit;padding:.45rem;border:1px solid #91a9bc;border-radius:6px;width:100%;box-sizing:border-box;background:white;color:var(--ink)}
+.rr-list .rr-result{display:block;font-weight:700;color:var(--tone);margin-top:.4rem}
+@media print{
+ @page{margin:14mm}
+ body,main,.rr-list{background:#fff!important;margin:0!important;padding:0!important;width:100%!important;max-width:none!important}
+ body.rr-print-list> :not(main),body.rr-print-list main> :not(.rr-list),header,footer,.cookie-banner,.rr-list .rr-actions,.rr-list .rr-download,.rr-list .rr-tag{display:none!important}
+ .rr-list{border:0;box-shadow:none;overflow:visible}
+ .rr-list .rr-head,.rr-list .rr-body{padding:0}
+ .rr-list p,.rr-list label,.rr-list output{font-size:10pt;line-height:1.3}
+ .rr-list .rr-row{padding:7pt 0;break-inside:avoid}
+ .rr-list .rr-calc{padding:4pt 0;margin:6pt 0}
+ .rr-numbers{grid-template-columns:repeat(4,1fr);margin:5pt 0}
+ .rr-list .rr-head h2{font-size:18pt}
+ .rr-list .rr-tag{display:block}
+ .rr-list .rr-tag output{display:none}
+}
+
+    main{padding-top:2.2rem} main p,main .article-intro,main h1{text-align:left}
+    main h1{font-size:clamp(1.92rem,4.5vw,2.8rem);line-height:1.12;letter-spacing:-.035em;margin:1rem 0}
+    .rr-path{font-size:.94rem;color:#52637a}
+    main p, main li{line-height:1.65}
+    </style>
 </head>
 <body>
   <header>
@@ -387,13 +479,28 @@
   </header>
 
 <main>
-    <h1>Errores típicos en la gestión de stock veterinario y cómo evitarlos</h1>
-    <p class="article-intro">
-        La farmacia y la tienda de una clínica veterinaria pueden ser una fuente importante de ingresos, pero también un foco
-        de pérdidas si el stock no se controla bien. En este artículo revisamos los errores más frecuentes que cometen las
-        clínicas al gestionar su inventario y proponemos soluciones prácticas, apoyadas en herramientas digitales específicas
-        para el entorno veterinario.
-    </p>
+    <nav class="rr-path" aria-label="Ruta de navegación"><a href="/">RedRedSG</a> / <a href="/redvet.html">RedVet</a> / <span aria-current="page">Inventario</span></nav>
+    <h1>Cómo controlar el inventario de una clínica veterinaria</h1>
+    <p class="article-intro">Cuenta cada producto en la misma unidad que utilizas al registrar las entradas y salidas. Anota la sede, el lote y la caducidad cuando corresponda. Si el conteo no coincide con el registro, revisa los movimientos antes de ajustar el saldo.</p>
+    <section class="rr-list" id="lista-practica" aria-labelledby="titulo-lista">
+<div class="rr-head"><div class="rr-tag">RedVet · Lista práctica · <output aria-label="Progreso de la lista" aria-live="polite"></output></div>
+<h2 id="titulo-lista">Compara el inventario con el estante</h2><a class="rr-download" href="/plantilla-inventario-veterinario.csv" download>Descargar plantilla CSV con ejemplo</a></div>
+<div class="rr-body">
+<label class="rr-row"><input type="checkbox"><span><strong>Fija una hora de corte</strong>Registra las entradas y salidas hasta ese momento. Separa los movimientos posteriores.</span></label>
+<label class="rr-row"><input type="checkbox"><span><strong>Cuenta por ubicación</strong>Usa una fila por sede, producto y lote. Distingue las cajas completas de las piezas sueltas y conviértelas a una sola unidad.</span></label>
+<label class="rr-row"><input type="checkbox"><span><strong>Investiga las diferencias</strong>Revisa ventas, consumos internos, devoluciones, traspasos y mermas. Documenta la causa antes de corregir el saldo.</span></label>
+<label class="rr-row"><input type="checkbox"><span><strong>Prepara la reposición</strong>Suma las unidades utilizables de todos los lotes del producto en la misma sede. Descuenta una sola vez los pedidos confirmados en tránsito.</span></label>
+<div class="rr-calc">
+<h3>Ejemplo de reposición de guantes</h3>
+<p>Empezaste con 12 cajas y recibiste 8. Vendiste 5, usaste 2 y retiraste 1 por merma. El saldo esperado es 12. Si cuentas 10, faltan 2 por conciliar.</p>
+<p>Cuando las existencias disponibles llegan al mínimo, resta del objetivo lo que tienes y lo que ya viene en camino. Con 10 cajas disponibles, un objetivo de 18 y 3 en tránsito, pedirías 5.</p>
+<div id="rr-interactivo" hidden><div class="rr-numbers"><label>Disponibles<input type="number" inputmode="numeric" min="0" max="9999999" step="1" required value="10"></label><label>Mínimo<input type="number" inputmode="numeric" min="0" max="9999999" step="1" required value="10"></label><label>Objetivo<input type="number" inputmode="numeric" min="0" max="9999999" step="1" required value="18"></label><label>En tránsito<input type="number" inputmode="numeric" min="0" max="9999999" step="1" required value="3"></label></div><output aria-label="Resultado de reposición" class="rr-result" aria-live="polite"></output></div>
+</div>
+<p class="rr-note">La plantilla y la calculadora son herramientas independientes de esta página. No se conectan a RedVet ni generan pedidos. El CSV es para conteo manual, sin fórmulas. Sustituye el ejemplo y suma por producto y sede antes de calcular.</p>
+<div class="rr-actions rr-controls" hidden><button class="rr-print" type="button">Imprimir lista o guardar en PDF</button><button class="rr-reset" type="button">Reiniciar</button></div>
+<div class="rr-actions rr-links"><a href="/redvet.html">Inventario en RedVet</a> <a href="/redtpv.html">Punto de venta RedTPV</a> <a href="/articulo-digitalizar-clinica-veterinaria-2026.html">Digitalizar la clínica</a></div>
+</div>
+</section>
 
     <h2>1. No tener un inventario centralizado y actualizado</h2>
     <p>
@@ -402,9 +509,7 @@
         aparece en los registros y lo que realmente hay en las estanterías.
     </p>
     <p>
-        La solución pasa por disponer de un <strong>inventario único</strong>, accesible para todo el equipo, donde cada
-        entrada y salida quede reflejada. Un sistema de punto de venta como RedTPV ayuda a conseguirlo porque cada venta
-        descuenta unidades de forma automática y cada reposición entra con su proveedor correspondiente.
+        Mantén un <strong>inventario único</strong> al que acceda el personal autorizado. En RedVet, la venta de un producto con seguimiento de existencias descuenta la cantidad vendida. Los servicios quedan fuera de ese control. Al recibir mercancía, comprueba el proveedor y las cantidades.
     </p>
 
     <h2>2. No clasificar bien los productos</h2>
@@ -434,9 +539,7 @@
         a cada proveedor.
     </p>
     <p>
-        Un buen hábito es vincular siempre la recepción de un pedido a un <strong>albarán o factura</strong> en el sistema:
-        se registran cantidades, lotes y fechas de caducidad, y se actualiza el inventario. De este modo, cualquier revisión
-        futura permite saber qué se ha comprado, cuándo y a qué precio.
+        Compara las cantidades recibidas con la <strong>nota de entrega o factura</strong>. Si llegan varios lotes de un mismo producto, anota cada uno en una fila de la plantilla y conserva el comprobante de compra.
     </p>
 
     <h2>4. No controlar las fechas de caducidad</h2>
@@ -446,12 +549,12 @@
         lote pase desapercibido.
     </p>
     <p>
-        Una estrategia efectiva consiste en:
+        Para llevar un control manual por lote con la plantilla, sigue estos pasos.
     </p>
     <ul>
-        <li>Registrar la fecha de caducidad al dar de alta cada lote en el inventario.</li>
-        <li>Revisar de forma periódica (por ejemplo, una vez al mes) los productos que caducan en los próximos 3–6 meses.</li>
-        <li>Planificar promociones o cambios de formato para darles salida antes de que caduquen.</li>
+        <li>Anota la fecha de caducidad de cada lote en su fila.</li>
+        <li>Una vez al mes, por ejemplo, revisa los lotes que vencerán en los próximos tres meses.</li>
+        <li>Identifica los lotes que vencen primero y consulta con el proveedor las opciones de devolución.</li>
     </ul>
 
     <h2>5. No definir stocks mínimos ni máximos</h2>
@@ -464,7 +567,7 @@
         Establecer <strong>niveles objetivo</strong> para los productos clave ayuda a equilibrar el inventario:
     </p>
     <ul>
-        <li><strong>Stock mínimo:</strong> cuando se alcanza, es momento de lanzar un nuevo pedido.</li>
+        <li><strong>Stock mínimo:</strong> al alcanzarlo, comprueba cuánto viene en camino antes de pedir más.</li>
         <li><strong>Stock máximo:</strong> límite a partir del cual no conviene seguir acumulando producto.</li>
     </ul>
     <p>
@@ -504,7 +607,7 @@
         ventas, el inventario y la relación con proveedores, permiten:
     </p>
     <ul>
-        <li>Actualizar el stock de forma automática con cada venta registrada.</li>
+        <li>Revisar las ventas de productos y contrastarlas con el inventario.</li>
         <li>Vincular compras y entradas de mercancía a proveedores concretos.</li>
         <li>Generar informes por categorías, periodos y formas de pago.</li>
         <li>Configurar alertas de stock mínimo para productos críticos.</li>
@@ -556,6 +659,42 @@
     })();
 </script>
   <script src="/js/site-header-scroll.js?v=20261205"></script>
+<script>
+(() => {
+  const box = document.getElementById('lista-practica');
+  const checks = [...box.querySelectorAll('input[type="checkbox"]')];
+  const count = box.querySelector('output');
+  const calculator = box.querySelector('#rr-interactivo');
+  const fields = [...box.querySelectorAll('input[type="number"]')];
+  function update() {
+    count.textContent = checks.filter(item => item.checked).length + ' de ' + checks.length;
+    if (!calculator) return;
+    const [available, minimum, target, incoming] = fields.map(field => field.valueAsNumber);
+    const result = calculator.querySelector('output');
+    if (fields.some(field => !field.validity.valid)) {
+      result.textContent = 'Usa cantidades enteras entre 0 y 9 999 999.';
+    } else if (target < minimum) {
+      result.textContent = 'El objetivo debe ser igual o superior al mínimo.';
+    } else {
+      const quantity = available <= minimum ? Math.max(0, target - available - incoming) : 0;
+      result.textContent = quantity ? 'Pedido sugerido de ' + quantity + (quantity === 1 ? ' unidad.' : ' unidades.') : 'Con estos datos, la sugerencia es de 0 unidades adicionales.';
+    }
+  }
+  box.addEventListener('input', update);
+  box.querySelector('.rr-reset').addEventListener('click', () => {
+    checks.forEach(item => { item.checked = false; });
+    fields.forEach(item => { item.value = item.defaultValue; });
+    update();
+  });
+  box.querySelector('.rr-print').addEventListener('click', () => {
+    document.body.classList.add('rr-print-list');
+    try { window.print(); } finally { document.body.classList.remove('rr-print-list'); }
+  });
+  if (calculator) calculator.hidden = false;
+  box.querySelector('.rr-controls').hidden = false;
+  update();
+})();
+</script>
 </body>
 </html>
 
