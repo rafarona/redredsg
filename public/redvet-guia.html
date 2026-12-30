@@ -1,9 +1,62 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-MX">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Manual de Usuario de RedVet</title>
+    <title>Manual de RedVet para clínicas veterinarias | Citas y expedientes</title>
+    <meta name="description" content="Aprende a configurar tu clínica en RedVet, registrar pacientes, consultar la agenda por sucursal y compartir la información autorizada con RedPet.">
+    <link rel="canonical" href="https://redredsg.com/redvet-guia.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://redredsg.com/redvet-guia.html#manual",
+      "url": "https://redredsg.com/redvet-guia.html",
+      "name": "Manual de RedVet para clínicas veterinarias | Citas y expedientes",
+      "description": "Aprende a configurar tu clínica en RedVet, registrar pacientes, consultar la agenda por sucursal y compartir la información autorizada con RedPet.",
+      "inLanguage": "es-MX",
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://redredsg.com/#organizacion",
+        "name": "RedRedSG",
+        "url": "https://redredsg.com/"
+      },
+      "about": {
+        "@id": "https://redredsg.com/redvet.html#app"
+      },
+      "breadcrumb": {
+        "@id": "https://redredsg.com/redvet-guia.html#ruta"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://redredsg.com/redvet-guia.html#ruta",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "RedRedSG",
+          "item": "https://redredsg.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "RedVet",
+          "item": "https://redredsg.com/redvet.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Manual de RedVet",
+          "item": "https://redredsg.com/redvet-guia.html"
+        }
+      ]
+    }
+  ]
+}
+    </script>
     <link rel="icon" href="images/logo-oficial.png" type="image/png">
     <!-- Carga de Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -412,6 +465,34 @@
 
   </style>
   <link rel="stylesheet" href="/css/site-header-scroll.css?v=20261205">
+  <style>
+    .guia-ruta,.guia-atajos{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .8rem;font:600 .92rem/1.5 Inter,Arial,sans-serif}
+    .guia-ruta{margin:0 0 1.2rem;color:#475569}
+    .guia-ruta a,.guia-atajos a{color:#075995;text-decoration:underline;text-underline-offset:3px}
+    .guia-atajos{margin:1rem 0}
+    .guia-atajos a{background:#edf6ff;border:1px solid #c9e3fb;border-radius:1.3rem;padding:.45rem .9rem;text-decoration:none}
+    .guia-atajos a:hover,.guia-atajos a:focus{background:#dbeeff}
+    [id]{scroll-margin-top:8rem}
+
+    .cards{max-width:56rem;margin:auto;padding:clamp(1rem,3vw,2rem);box-sizing:border-box}
+    .cards h1{font-size:clamp(1.85rem,4vw,2.8rem);line-height:1.13;font-weight:800}
+    .cards h2,.cards h3{line-height:1.25}
+    .cards .reveal{opacity:1;transform:none}
+    .cards .two-col>div{min-width:0}
+    .cards .two-col>div:first-child{width:100%;max-width:280px;align-self:center}.cards main{display:grid;grid-template-columns:minmax(0,1fr);gap:.5rem}.cards main>*{min-width:0}
+    .cards .guia-atajos a{color:#075995}
+    .cards .guia-atajos{justify-content:center}
+
+    .cards .relative{position:relative}
+    .cards main{overflow-wrap:anywhere}
+    .cards iframe{border:none}
+    .cards .relative iframe{width:100%;height:100%}
+    .cards .guia-vinculo{color:#075995;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+    .cards .guia-atajos a::after,.cards .guia-ruta a::after{display:none}
+    @media(max-width:620px){.cards .section-container{padding:1rem}.cards .card{padding:.85rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+  <noscript><style>.toc-toggle{display:none}</style></noscript>
 </head>
 <body class="p-0 sm:p-0">
 
@@ -419,7 +500,7 @@
       <header>
     <div class="container header-wrap">
       <a href="/" class="brand">
-        <img class="brand-logo" src="/branding/icons/redred/redred-logo-512w.png" alt="RedRed">
+        <img width="512" height="256" class="brand-logo" src="/branding/icons/redred/redred-logo-512w.png" alt="RedRed">
       </a>
       <nav>
         <ul>
@@ -437,15 +518,18 @@
 
     <div class="max-w-4xl mx-auto p-4 sm:p-8 cards">
 
+        <main>
+        <nav class="guia-ruta" aria-label="Ruta de navegación"><a href="/">RedRedSG</a> / <a href="/redvet.html">RedVet</a> / <span aria-current="page">Manual de RedVet</span></nav>
         <!-- CABECERA PRINCIPAL -->
         <div class="text-center mb-8">
-            <h1 class="text-4xl sm:text-5xl font-extrabold"><span>Manual de Usuario de </span><span style="color: var(--brand-red);">Red</span><span style="color: var(--brand-blue);">Vet</span></h1>
-            <p class="text-lg text-gray-600">Tu guía completa para la gestión veterinaria moderna.</p>
+            <h1 class="text-4xl sm:text-5xl font-extrabold">Manual de <span style="color:#bf1622">Red</span><span style="color:#126ab0">Vet</span> para clínicas veterinarias</h1>
+            <p class="text-lg text-gray-600">Desde la primera ficha hasta el seguimiento de una visita.</p>
+            <div class="guia-atajos"><a href="#primeros-pasos">Configurar la clínica</a><a href="#anadir-mascotas">Registrar una mascota</a><a href="#iniciar-registro">Abrir una consulta</a><a href="#calendario-citas">Citas y recordatorios</a></div>
         </div>
 
         <!-- INTRODUCCIÓN -->
         <div class="section-container">
-            <p class="mb-4">¡Hola! <strong>RedVet</strong> es tu mejor aliado para la gestión moderna de la clínica veterinaria. Nuestro propósito es conectar a los profesionales con sus clientes de forma eficiente, eliminando el papeleo del historial clínico. Además, modernizamos la experiencia del cliente a través de su aplicación complementaria: <strong>RedPet</strong>.</p>
+            <p class="mb-4">Si estás empezando, configura los datos de la clínica y los permisos de cada empleado antes de registrar una visita. Si trabajas en recepción, revisa <a class="guia-vinculo" href="/agenda-veterinaria-sucursales.html">cómo organizar la agenda por sucursal</a> y distinguir las reservas de los avisos pendientes.</p>
         </div>
 
         <!-- TABLA DE CONTENIDO (ÍNDICE) -->
@@ -507,25 +591,25 @@
             <ul class="list-disc ml-6 space-y-3 text-gray-700">
                 <li>
                     <p class="font-semibold">Historial Clínico Centralizado (Digital):</p>
-                    <p>Todos los datos de los pacientes (consultas, vacunas, desparasitaciones, pruebas, cirugías) se almacenan de forma segura y digitalizada. <span class="text-teal-600 font-medium">¡Di adiós a los archivos de papel!</span></p>
+                    <p>Registra consultas, vacunas, desparasitaciones, pruebas y cirugías en la ficha del paciente.</p>
                 </li>
                 <li>
-                    <p class="font-semibold">Cliente Conectado (24/7):</p>
-                    <p>El dueño puede acceder al historial de su mascota en cualquier momento y lugar a través de la app <strong><span style="color: var(--brand-red);">Red</span><span style="color: var(--brand-blue);">Pet</span></strong>.</p>
+                    <p class="font-semibold">Historial en RedPet</p>
+                    <p>En RedPet, el propietario puede consultar los registros compartidos de sus mascotas. Los registros exclusivos de la clínica solo los ve la clínica que los creó.</p>
                 </li>
                 <li>
-                    <p class="font-semibold">Compartir Historial sin Límites:</p>
-                    <p>El cliente puede autorizar el acceso total al historial de su mascota a otras clínicas dentro de la red <strong><span style="color: var(--brand-red);">Red</span><span style="color: var(--brand-blue);">Vet</span></strong> - <strong><span style="color: var(--brand-red);">Red</span><span style="color: var(--brand-blue);">Pet</span></strong>, facilitando diagnósticos rápidos y precisos, incluso en la primera visita.</p>
+                    <p class="font-semibold">Autorización de la clínica</p>
+                    <p>El propietario elige las clínicas que pueden consultar el historial compartido. Consulta <a class="guia-vinculo" href="/redpet-guia.html#gestion-clinicas">cómo gestionar las autorizaciones en RedPet</a>.</p>
                 </li>
             </ul>
 
             <h3 id="automatizacion-y-gestion" class="text-2xl font-bold mt-6 mb-3">1.2. Automatización y Gestión</h3>
             <ul class="list-disc ml-6 space-y-3 text-gray-700">
                 <li>
-                    <p class="font-semibold">Papelería Automática:</p>
+                    <p class="font-semibold">Documentos y carteles</p>
                     <ul class="list-disc ml-6 text-sm mt-1 space-y-1">
-                        <li>Generación automática de Recetas y Certificados Médicos.</li>
-                        <li>Generación automática de Carteles de Autorización para usuarios de <strong><span style="color: var(--brand-red);">Red</span><span style="color: var(--brand-blue);">Pet</span></strong>.</li>
+                        <li>Genera recetas y certificados médicos desde la aplicación.</li>
+                        <li>En Ajustes, crea un cartel con el QR de tu clínica para usuarios de RedPet.</li>
                     </ul>
                 </li>
                 <li>
@@ -535,13 +619,13 @@
                 <li>
                     <p class="font-semibold">Organiza tus citas:</p>
                     <ul class="list-disc ml-6 text-sm mt-1 space-y-1">
-                        <li>Recordatorios automáticos para próximas visitas.</li>
-                        <li>Envía un WhatsApp a tu cliente al agendar la cita.</li>
+                        <li>Comprueba las fechas de seguimiento en Recordatorios.</li>
+                        <li>Si eliges avisar por WhatsApp, revisa el mensaje y confirma el envío en WhatsApp.</li>
                     </ul>
                 </li>
                 <li>
-                    <p class="font-semibold">Integración Total con <span style="color: var(--brand-red);">Red</span><span style="color: var(--brand-tpv-green);">TPV</span>:</p>
-                    <p>La conexión con tu Terminal Punto de Venta es completa, simplificando cobros, inventario y cierres de caja.</p>
+                    <p class="font-semibold">Ventas con <span style="color: var(--brand-red);">Red</span><span style="color: var(--brand-tpv-green);">TPV</span>:</p>
+                    <p>Gestiona cobros, inventario y cierres de caja desde el punto de venta.</p>
                 </li>
             </ul>
         </div>
@@ -549,22 +633,22 @@
         <!-- SECCIÓN 2: PRIMEROS PASOS -->
         <div id="primeros-pasos" class="section-container reveal stack">
             <h2 class="text-3xl font-extrabold">2. Primeros Pasos: Configuración Inicial</h2>
-            <p class="text-gray-600 mb-6">Para que la aplicación esté 100% lista y adaptada a tu clínica, sigue esta sencilla secuencia de pasos:</p>
+            <p class="text-gray-600 mb-6">Revisa el acceso, los datos de tu clínica y los permisos del equipo.</p>
 
             <h3 id="acceso-y-seguridad" class="text-2xl font-bold mb-3">2.1. Acceso y Seguridad</h3>
             <div class="card two-col reverse">
-                <div><img src="images/redvetlogin.png" alt="Pantalla de inicio de sesión de RedVet" class="phone-shot"></div>
+                <div><img width="1170" height="2532" loading="lazy" decoding="async" src="images/redvetlogin.png" alt="Pantalla de inicio de sesión de RedVet" class="phone-shot"></div>
                 <div>
                     <h4 class="text-xl font-semibold mb-2">Registro e Inicio de Sesión</h4>
                     <ul class="list-disc ml-6 space-y-1 text-gray-700">
-                        <li><strong>Acceso Rápido:</strong> Ingresa con tu cuenta de <strong>Apple</strong> o <strong>Google</strong>.</li>
+                        <li><strong>Acceso Rápido:</strong> Elige <strong>Google</strong> o <strong>Apple</strong> entre las opciones disponibles en tu dispositivo.</li>
                         <li><strong>Acceso Normal:</strong> Usa tu <strong>Correo electrónico</strong> y <strong>Contraseña</strong>.</li>
                         <li><strong>Registro:</strong> Si eres nuevo, completa el formulario. Recibirás un email para verificar tu cuenta.</li>
                     </ul>
                 </div>
             </div>
             <div class="card two-col mt-4">
-                <div><img src="images/redvetpin.jpeg" alt="Configuración PIN de Administrador en RedVet" class="phone-shot"></div>
+                <div><img width="610" height="1356" loading="lazy" decoding="async" src="images/redvetpin.jpeg" alt="Configuración PIN de Administrador en RedVet" class="phone-shot"></div>
                 <div>
                     <h4 class="text-xl font-semibold mb-2">Configuración del PIN de Administrador</h4>
                     <div class="bg-red-50 p-3 rounded-lg border border-red-200">
@@ -576,13 +660,13 @@
             <div class="mt-4">
                 <p class="text-gray-700 font-semibold mb-2">Video explicativo: Acceso y seguridad</p>
                 <div class="relative" style="padding-bottom:56.25%;height:0;overflow:hidden;border-radius:0.75rem;">
-                    <iframe src="https://www.youtube.com/embed/Sr_NWRihpo8?rel=0" title="Acceso y seguridad en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <iframe loading="lazy" src="https://www.youtube.com/embed/Sr_NWRihpo8?rel=0" title="Acceso y seguridad en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                 </div>
             </div>
 
             <h3 id="configuracion-clinica" class="text-2xl font-bold mt-6 mb-3">2.2. Configuración de la Clínica</h3>
             <div class="card two-col reverse">
-                 <div><img src="images/redvet.clinica.png" alt="Menú lateral de RedVet" class="phone-shot"></div>
+                 <div><img width="1170" height="2532" loading="lazy" decoding="async" src="images/redvet.clinica.png" alt="Menú lateral de RedVet" class="phone-shot"></div>
                 <div>
                     <p class="text-gray-700">Ve al <strong>Menú Lateral → Mi Clínica</strong> para completar la información de tu negocio:</p>
                      <ul class="list-disc ml-6 space-y-1 text-gray-700 mt-2">
@@ -595,20 +679,20 @@
             <div class="mt-4">
                 <p class="text-gray-700 font-semibold mb-2">Video explicativo: Configuración de la clínica</p>
                 <div class="relative" style="padding-bottom:56.25%;height:0;overflow:hidden;border-radius:0.75rem;">
-                    <iframe src="https://www.youtube.com/embed/dD5f2_F4Y84?rel=0" title="Configuración de la clínica en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <iframe loading="lazy" src="https://www.youtube.com/embed/dD5f2_F4Y84?rel=0" title="Configuración de la clínica en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                 </div>
             </div>
 
             <h3 id="gestion-empleados" class="text-2xl font-bold mt-6 mb-3">2.3. Gestión de Empleados</h3>
              <div class="card two-col">
-                <div><img src="images/redvet.empleado.png" alt="Gestión de usuarios en RedVet" class="phone-shot"></div>
+                <div><img width="1170" height="2532" loading="lazy" decoding="async" src="images/redvet.empleado.png" alt="Gestión de usuarios en RedVet" class="phone-shot"></div>
                 <div>
                     <p class="text-gray-700 mb-2">Desde el <strong>Menú Lateral → Gestión de Usuarios</strong>, puedes dar de alta a tu personal y asignarles permisos (Roles):</p>
                     <ul class="list-disc ml-6 space-y-1 text-gray-700">
                         <li><strong>Fundador:</strong> Rol inmutable del creador de la cuenta.</li>
                         <li><strong>Veterinario:</strong> Puede gestionar registros médicos.</li>
                         <li><strong>Administrador:</strong> Puede editar datos de la clínica y gestionar empleados.</li>
-                        <li><strong>Sin Roles:</strong> Puede crear citas y consultar historiales.</li>
+                        <li><strong>Personal sin rol clínico.</strong> Para gestionar citas necesita el permiso correspondiente. Gestionar citas no concede acceso al historial clínico.</li>
                     </ul>
                 </div>
             </div>
@@ -616,7 +700,7 @@
         <div class="section-container mt-2 mb-4">
             <p class="text-gray-700 font-semibold mb-2">Video explicativo: Gestión de empleados</p>
             <div class="relative" style="padding-bottom:56.25%;height:0;overflow:hidden;border-radius:0.75rem;">
-                <iframe src="https://www.youtube.com/embed/UZrVFpibsf4?rel=0" title="Gestión de empleados en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <iframe loading="lazy" src="https://www.youtube.com/embed/UZrVFpibsf4?rel=0" title="Gestión de empleados en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
             </div>
         </div>
         
@@ -627,7 +711,7 @@
 
             <h3 id="anadir-clientes" class="text-2xl font-bold mb-3">3.1. Añadir Clientes</h3>
             <div class="card two-col reverse">
-                <div><img src="images/redvet.crearcliente.png" alt="Crear Cliente en RedVet" class="phone-shot"></div>
+                <div><img width="1170" height="2532" loading="lazy" decoding="async" src="images/redvet.crearcliente.png" alt="Crear Cliente en RedVet" class="phone-shot"></div>
                 <div>
                     <p class="text-gray-700">En la <strong>Pantalla Principal</strong>, pulsa el <strong>Botón Rojo (+)</strong> para crear las fichas de los dueños de las mascotas.</p>
                 </div>
@@ -635,7 +719,7 @@
 
             <h3 id="anadir-mascotas" class="text-2xl font-bold mt-6 mb-3">3.2. Añadir Mascotas</h3>
             <div class="card two-col">
-                <div><img src="images/redvet.editarmascota.png" alt="Editar/Crear Mascota en RedVet" class="phone-shot"></div>
+                <div><img width="1170" height="2532" loading="lazy" decoding="async" src="images/redvet.editarmascota.png" alt="Editar/Crear Mascota en RedVet" class="phone-shot"></div>
                 <div>
                     <p class="text-gray-700">Entra a la ficha de cada cliente y utiliza la opción correspondiente para ingresar los datos de sus mascotas.</p>
                 </div>
@@ -646,12 +730,12 @@
             <ul class="list-disc ml-6 space-y-2 text-gray-700">
                 <li><strong>Información General:</strong> Edad, Sexo, Microchip, Alergias, etc.</li>
                 <li><strong>Botones de Acción:</strong> Permiten emitir certificados, editar la ficha, o iniciar un nuevo registro clínico.</li>
-                <li><strong>Historial Veterinario:</strong> Muestra todos los procedimientos en orden cronológico, con filtros. Solo puedes editar registros durante las primeras <strong>24 horas</strong>.</li>
+                <li><strong>Historial veterinario.</strong> Revisa los registros disponibles por fecha y tipo de atención. Para editarlos deben haber pasado menos de 24 horas desde su creación y necesitas el permiso clínico correspondiente en la clínica y sede de origen.</li>
             </ul>
             <div class="mt-4">
                 <p class="text-gray-700 font-semibold mb-2">Video explicativo: Gestión de clientes y mascotas</p>
                 <div class="relative" style="padding-bottom:56.25%;height:0;overflow:hidden;border-radius:0.75rem;">
-                    <iframe src="https://www.youtube.com/embed/Sk_26zNzyMg?rel=0" title="Gestión de clientes y mascotas en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <iframe loading="lazy" src="https://www.youtube.com/embed/Sk_26zNzyMg?rel=0" title="Gestión de clientes y mascotas en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                 </div>
             </div>
         </div>
@@ -663,12 +747,12 @@
             
             <h3 id="iniciar-registro" class="text-2xl font-bold mb-3">4.1. Iniciar un Registro Clínico</h3>
             <div class="card two-col reverse">
-                <div><img src="images/redvet.consulta1.png" alt="Crear registro clínico en RedVet" class="phone-shot"></div>
+                <div><img width="1170" height="2532" loading="lazy" decoding="async" src="images/redvet.consulta1.png" alt="Crear registro clínico en RedVet" class="phone-shot"></div>
                 <div>
-                    <p class="text-gray-700">En la ficha de la mascota, elige <strong>Inclusión de Registro Clínico</strong>. Todas las fichas requieren:</p>
+                    <p class="text-gray-700">En la ficha de la mascota, elige <strong>Inclusión de Registro Clínico</strong>. Para una consulta, revisa lo siguiente.</p>
                      <ul class="list-disc ml-6 space-y-1 text-gray-700 mt-2">
                         <li><strong>Fecha y Veterinario</strong> que atiende.</li>
-                        <li><strong>Exploración General:</strong> Motivo de la visita (obligatorio) y signos vitales.</li>
+                        <li><strong>Motivo de la visita y exploración física.</strong> Ambos son obligatorios en la consulta. Completa también los signos vitales que correspondan.</li>
                     </ul>
                 </div>
             </div>
@@ -687,19 +771,19 @@
             <p class="text-gray-600 mb-2">Al terminar, tienes dos opciones:</p>
             <ul class="list-disc ml-6 space-y-1 text-gray-700">
                 <li><strong>Guardar:</strong> Almacena el historial clínico.</li>
-                <li><strong>Guardar y Cobrar:</strong> Si usas RedTPV, te lleva directamente a la pantalla de cobro.</li>
+                <li><strong>Guardar y cobrar.</strong> Abre la venta cuando la clínica tiene artículos, tu perfil puede vender y el paciente no está hospitalizado.</li>
             </ul>
             <div class="mt-4 space-y-4">
                 <div>
                     <p class="text-gray-700 font-semibold mb-2">Video explicativo: Flujo de consulta (Parte 1)</p>
                     <div class="relative" style="padding-bottom:56.25%;height:0;overflow:hidden;border-radius:0.75rem;">
-                        <iframe src="https://www.youtube.com/embed/C4-WwL_3cYg?rel=0" title="Flujo de consulta en RedVet - Parte 1" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                        <iframe loading="lazy" src="https://www.youtube.com/embed/C4-WwL_3cYg?rel=0" title="Flujo de consulta en RedVet - Parte 1" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                     </div>
                 </div>
                 <div>
                     <p class="text-gray-700 font-semibold mb-2">Video explicativo: Flujo de consulta (Parte 2)</p>
                     <div class="relative" style="padding-bottom:56.25%;height:0;overflow:hidden;border-radius:0.75rem;">
-                        <iframe src="https://www.youtube.com/embed/4GF9K7oFAeg?rel=0" title="Flujo de consulta en RedVet - Parte 2" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                        <iframe loading="lazy" src="https://www.youtube.com/embed/4GF9K7oFAeg?rel=0" title="Flujo de consulta en RedVet - Parte 2" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                     </div>
                 </div>
             </div>
@@ -712,34 +796,37 @@
             
             <h3 id="pantalla-principal" class="text-2xl font-bold mb-3">5.1. Pantalla Principal</h3>
              <div class="card two-col">
-                <div><img src="images/redvet.home.png" alt="Pantalla principal RedVet" class="phone-shot"></div>
+                <div><img width="1170" height="2532" loading="lazy" decoding="async" src="images/redvet.home.png" alt="Pantalla principal RedVet" class="phone-shot"></div>
                 <div>
                     <p class="text-gray-700 mb-2">Es tu centro de control, desde donde puedes:</p>
                     <ul class="list-disc ml-6 space-y-1">
                         <li><strong>Cambiar de Empleado:</strong> Tocando tu nombre.</li>
                         <li><strong>Buscar Clientes:</strong> Por nombre, email o ID.</li>
-                        <li><strong>Escanear QR:</strong> Para acceder rápidamente al historial de un cliente con RedPet.</li>
+                        <li><strong>Escanear QR.</strong> Identifica al cliente de RedPet. El acceso al historial depende de los permisos y autorizaciones.</li>
                         <li><strong>Agregar Clientes:</strong> Con el botón rojo (+).</li>
                         <li><strong>Acceder al Menú Lateral:</strong> Para funciones avanzadas.</li>
                     </ul>
                 </div>
             </div>
 
-            <h3 id="calendario-citas" class="text-2xl font-bold mt-6 mb-3">5.2. Calendario y Citas</h3>
+            <h3 id="calendario-citas" class="text-2xl font-bold mt-6 mb-3">5.2. Cómo agendar citas y revisar recordatorios</h3>
             <div class="card two-col reverse">
-                <div><img src="images/redvet.calendario.png" alt="Calendario y recordatorios en RedVet" class="phone-shot"></div>
+                <div><img width="1170" height="2532" loading="lazy" decoding="async" src="images/redvet.calendario.png" alt="Calendario y recordatorios en RedVet" class="phone-shot"></div>
                 <div>
-                    <p class="text-gray-700 mb-2">En <strong>Menú Lateral → Calendario</strong>, puedes gestionar tu agenda.</p>
+                    <p class="text-gray-700 mb-2">En el menú lateral, abre <strong>Calendario</strong>. Si trabajas en varias sucursales, revisa primero la sede activa.</p>
                      <ul class="list-disc ml-6 space-y-1">
-                        <li><strong>Crear Cita:</strong> Rellena los datos del evento.</li>
-                        <li><strong>Notificaciones Automáticas:</strong> Al guardar, la cita aparece en la app RedPet del cliente y se envía una confirmación por WhatsApp.</li>
+                        <li><strong>Citas.</strong> Comprueba si la mascota ya tiene una reserva. Al crear una cita, revisa la ficha, el motivo, el día, la hora y quién la atenderá. Guarda y comprueba que figure en la agenda.</li>
+                        <li><strong>Recordatorios.</strong> Una fecha de seguimiento puede estar pendiente de concretar. Si acuerdas una hora, usa el icono de calendario del aviso para abrir una cita con datos de la ficha.</li>
+                        <li><strong>WhatsApp.</strong> Si eliges esta opción al crear una cita, revisa el mensaje y confirma el envío en WhatsApp. También puedes usar el icono de WhatsApp en una cita o un recordatorio.</li>
+                        <li><strong>RedPet.</strong> El propietario puede <a class="guia-vinculo" href="/redpet-guia.html#recordatorios">consultar las fechas vinculadas a su cuenta</a>.</li>
                     </ul>
                 </div>
             </div>
             <div class="mt-4">
-                <p class="text-gray-700 font-semibold mb-2">Video explicativo: Calendario y citas</p>
+                <p class="text-gray-700 font-semibold mb-2"><a class="guia-vinculo" href="/agenda-veterinaria-sucursales.html#revision">Lista imprimible para empezar el turno</a> · <a class="guia-vinculo" href="/redvet-chatgpt.html#primera-prueba">Consultar la agenda con ChatGPT</a></p>
+                <p class="text-gray-700 font-semibold mb-2">Tutorial de RedVet sobre recordatorios y citas</p>
                 <div class="relative" style="padding-bottom:56.25%;height:0;overflow:hidden;border-radius:0.75rem;">
-                    <iframe src="https://www.youtube.com/embed/UmUpUqm5Atc?rel=0" title="Calendario y citas en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <iframe loading="lazy" src="https://www.youtube.com/embed/UmUpUqm5Atc?rel=0" title="Calendario y citas en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                 </div>
             </div>
         </div>
@@ -751,7 +838,7 @@
 
             <h3 id="gestion-sesion" class="text-2xl font-bold mb-3">6.1. Gestión de Sesión</h3>
             <div class="card two-col">
-                <div><img src="images/redvet.usuario por defecto.png" alt="Selección de usuario por defecto y NIP en RedVet" class="phone-shot"></div>
+                <div><img width="1170" height="2532" loading="lazy" decoding="async" src="images/redvet.usuario por defecto.png" alt="Selección de usuario por defecto y NIP en RedVet" class="phone-shot"></div>
                 <div>
                     <p class="text-gray-700 mb-2">Desde el menú lateral, puedes:</p>
                     <ul class="list-disc ml-6 space-y-1">
@@ -763,7 +850,7 @@
 
             <h3 id="id-qr-clinica" class="text-2xl font-bold mt-6 mb-3">6.2. ID y QR de la Clínica</h3>
             <div class="card two-col reverse">
-                <div><img src="images/redvet.qr.png" alt="ID y QR de la clínica en RedVet" class="phone-shot"></div>
+                <div><img width="1170" height="2532" loading="lazy" decoding="async" src="images/redvet.qr.png" alt="ID y QR de la clínica en RedVet" class="phone-shot"></div>
                 <div>
                     <p class="text-gray-700">En <strong>Menú Lateral → ID/QR Clínica</strong>, encontrarás el código QR que tus clientes pueden escanear con la app RedPet para vincularse con tu clínica y compartir historiales.</p>
                 </div>
@@ -771,14 +858,14 @@
 
             <h3 id="configuracion-avanzada" class="text-2xl font-bold mt-6 mb-3">6.3. Configuración Avanzada</h3>
             <div class="card two-col">
-                <div><img src="images/redvet.ajustes.png" alt="Ajustes avanzados en RedVet" class="phone-shot"></div>
+                <div><img width="1170" height="2532" loading="lazy" decoding="async" src="images/redvet.ajustes.png" alt="Ajustes avanzados en RedVet" class="phone-shot"></div>
                 <div>
                     <p class="text-gray-700 mb-2">En <strong>Menú Lateral → Ajustes</strong>, tienes opciones importantes:</p>
                     <ul class="list-disc ml-6 space-y-1">
                         <li><strong>Seguridad:</strong> Cambiar contraseña o desvincular cuentas de Google/Apple.</li>
-                        <li><strong>Integración:</strong> Activar la sincronización con <strong>Google Calendar</strong>.</li>
+                        <li><strong>Integración:</strong> Conecta la cuenta de Google de la clínica y autoriza la sincronización si deseas usar <a class="guia-vinculo" href="/agenda-veterinaria-sucursales.html#calendarios">Google Calendar para citas y recordatorios</a>.</li>
                         <li><strong>Marketing:</strong> Generar un cartel con tu QR para invitar a los clientes a descargar RedPet.</li>
-                        <li><strong>Gestión de Datos:</strong> Exportar o importar datos de clientes e historiales.</li>
+                        <li><strong>Gestión de Datos:</strong> Antes de importar clientes y mascotas, revisa el ejemplo de archivo CSV y las columnas que admite la aplicación.</li>
                         <li class="text-red-600 font-semibold"><strong>Dar de Baja:</strong> Elimina la clínica del sistema (<strong>Advertencia: esta acción es irreversible</strong>).</li>
                     </ul>
                 </div>
@@ -786,11 +873,12 @@
             <div class="mt-4">
                 <p class="text-gray-700 font-semibold mb-2">Video explicativo: Configuración avanzada</p>
                 <div class="relative" style="padding-bottom:56.25%;height:0;overflow:hidden;border-radius:0.75rem;">
-                    <iframe src="https://www.youtube.com/embed/6AIwK2kLD-U?rel=0" title="Configuración avanzada en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <iframe loading="lazy" src="https://www.youtube.com/embed/6AIwK2kLD-U?rel=0" title="Configuración avanzada en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
                 </div>
             </div>
         </div>
 
+        </main>
           <footer>
     <div class="container footer-wrap">
       <p>&copy; 2026 <span class="brand-word brand-redred-a">Red</span><span class="brand-word brand-redred-b">Red</span>. Todos los derechos reservados.</p>
