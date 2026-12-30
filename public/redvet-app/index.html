@@ -116,9 +116,14 @@
       z-index: 2;
     }
 
-    .rr-ad-right h4 {
-      font-size: 14px;
-      margin: 4px 0 8px;
+    /* Reservar el pie y ajustar la pieza 1:2 al espacio disponible. */
+    .rr-ad-space {
+      flex: 1 1 0;
+      min-height: 0;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
     }
 
     .rr-ad-placeholder {
@@ -163,8 +168,11 @@
 
     .rr-ad-banner {
       display: block;
-      width: 300px;
-      height: 600px;
+      position: relative;
+      height: 100%;
+      max-height: 600px;
+      max-width: 100%;
+      aspect-ratio: 1 / 2;
       border-radius: 8px;
       overflow: hidden;
       text-decoration: none;
@@ -184,8 +192,19 @@
       display: block;
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      position: absolute;
+      inset: 0;
+      object-fit: contain;
       pointer-events: none;
+    }
+
+    /* La portada sigue detrás del vídeo durante la carga o si se bloquea el inicio. */
+    .rr-ad-banner video {
+      opacity: 0;
+    }
+
+    .rr-ad-banner video.playing {
+      opacity: 1;
     }
 
     .rr-guide-link {
@@ -204,11 +223,12 @@
     }
 
     .rr-ad-sidebar-footer {
-      margin-top: auto;
+      flex: none;
+      margin-top: 8px;
       width: 100%;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 4px;
     }
 
     .rr-subscriptions-link {
@@ -344,13 +364,11 @@
       <div id="rr-app-container">
         <div id="rr-flutter-host"></div>
         <div class="rr-ad-right" id="rr-ad-right" style="display:none;">
-          <h4>Publicidad</h4>
-          <a class="rr-ad-banner" href="#" id="rr-ad-banner-link" role="button" aria-label="¿Aún sin IA en tu clínica? Prueba RedVet IA 3 días gratis">
-            <video autoplay muted loop playsinline preload="auto" poster="/images/landing-nueva/ad-redvet-ia-300x600.png">
-              <source src="/images/landing-nueva/ad-redvet-ia-300x600.mp4" type="video/mp4" />
-              <img src="/images/landing-nueva/ad-redvet-ia-300x600.png" alt="¿Aún sin IA en tu clínica? Prueba RedVet IA 3 días gratis" />
-            </video>
-          </a>
+          <div class="rr-ad-space" role="group" aria-label="Publicidad">
+            <a class="rr-ad-banner" href="#" id="rr-ad-banner-link" role="button" aria-label="¿Aún sin IA en tu clínica? Prueba RedVet IA 3 días gratis">
+              <img loading="lazy" src="/images/landing-nueva/ad-redvet-ia-300x600.png" alt="¿Aún sin IA en tu clínica? Prueba RedVet IA 3 días gratis" />
+            </a>
+          </div>
           <div class="rr-ad-sidebar-footer">
             <button type="button" class="rr-subscriptions-link" id="rr-subscriptions-link" aria-label="Suscripciones RedVet">Suscripciones</button>
             <a class="rr-guide-link" href="/redvet-guia.html" target="_blank" rel="noopener">Guía de usuario</a>
@@ -373,61 +391,153 @@
     var __rrIsAdFreeUser = false;
     var __rrLocalSidebarAd = null;
     var __rrCanSeeVerifiedVetOnlyAds = false;
-    var __rrDefaultSidebarAdHtml =
-      '<video autoplay muted loop playsinline preload="auto" poster="/images/landing-nueva/ad-redvet-ia-300x600.png">' +
-      '<source src="/images/landing-nueva/ad-redvet-ia-300x600.mp4" type="video/mp4" />' +
-      '<img src="/images/landing-nueva/ad-redvet-ia-300x600.png" alt="¿Aún sin IA en tu clínica? Prueba RedVet IA 3 días gratis" />' +
-      '</video>';
-    var __rrAppliedSidebarAdKey = 'default';
+    const defaultSidebarAd = {
+      title: '¿Aún sin IA en tu clínica? Prueba RedVet IA 3 días gratis',
+      mediaUrl: '/images/landing-nueva/ad-redvet-ia-300x600.png',
+      videoUrl: '/images/landing-nueva/ad-redvet-ia-300x600.mp4',
+    };
+    const sidebarLink = document.getElementById('rr-ad-banner-link');
+    let sidebarCreative = null;
+    let sidebarInView = false;
 
     window.__rrSetCanSeeVerifiedVetOnlyAds = function (value) {
       __rrCanSeeVerifiedVetOnlyAds = !!value;
     };
 
-    function __rrSidebarAdKey(payload) {
-      if (!payload || !payload.mediaUrl) return 'default';
-      return (
-        (payload.campaignId || '') +
-        '|' +
-        (payload.mediaUrl || '') +
-        '|' +
-        (payload.targetUrl || '')
-      );
+    function sidebarVisible() {
+      return (!canMeasureSidebar || sidebarInView) && !document.hidden && !__rrIsAdFreeUser &&
+        isWindowWideEnoughForAds() && sidebarLink.getClientRects().length > 0;
+    }
+
+    function syncSidebarVisibility() {
+      if (sidebarCreative) sidebarCreative.setVisible(sidebarVisible());
+    }
+
+    // Un segundo continuo con al menos la mitad del anuncio a la vista.
+    let canMeasureSidebar = false;
+    try {
+      const sidebarObserver = new IntersectionObserver(function (entries) {
+        const entry = entries[entries.length - 1];
+        sidebarInView = entry.isIntersecting && entry.intersectionRatio >= 0.5;
+        syncSidebarVisibility();
+      }, { threshold: 0.5 });
+      sidebarObserver.observe(sidebarLink);
+      canMeasureSidebar = true;
+    } catch (_) {
+      // Si no se puede medir la visibilidad, mostrar solo la portada.
+    }
+    document.addEventListener('visibilitychange', syncSidebarVisibility);
+
+    function createSidebarCreative(ad, key) {
+      const cover = new Image();
+      cover.alt = ad.title;
+      sidebarLink.setAttribute('aria-label', ad.title);
+      sidebarLink.textContent = '';
+      sidebarLink.appendChild(cover);
+      let video = null;
+      let visible = false;
+      let counted = false;
+      let timer = null;
+
+      function hasContent() {
+        return (cover.complete && cover.naturalWidth > 0) ||
+          (video && video.classList.contains('playing'));
+      }
+
+      function updateImpression() {
+        if (!visible || !hasContent()) {
+          clearTimeout(timer);
+          timer = null;
+        } else if (canMeasureSidebar && ad.campaignId && ad.exposureId && !counted && timer === null) {
+          timer = setTimeout(function () {
+            timer = null;
+            if (!visible || !sidebarVisible() || !hasContent()) return;
+            if (typeof window.__rrOnLocalSidebarAdVisible === 'function') {
+              counted = true;
+              window.__rrOnLocalSidebarAdVisible(ad.campaignId, ad.exposureId);
+            }
+          }, 1000);
+        }
+      }
+
+      function showCover() {
+        if (video) video.classList.remove('playing');
+        updateImpression();
+      }
+
+      function releaseVideo() {
+        if (!video) return;
+        video.onplaying = video.onwaiting = video.onerror = video.onpause = null;
+        video.pause();
+        video.removeAttribute('src');
+        video.load();
+        video.remove();
+        video = null;
+        updateImpression();
+      }
+
+      function setVisible(next) {
+        if (next === visible) return;
+        visible = next;
+        if (!visible) {
+          if (video) video.pause();
+          showCover();
+          return;
+        }
+        if (!cover.hasAttribute('src')) {
+          cover.onload = updateImpression;
+          cover.src = ad.mediaUrl;
+          if (canMeasureSidebar && ad.videoUrl) {
+            video = document.createElement('video');
+            video.muted = true;
+            video.loop = true;
+            video.playsInline = true;
+            video.setAttribute('aria-hidden', 'true');
+            video.onplaying = function () {
+              if (!visible) return;
+              video.classList.add('playing');
+              updateImpression();
+            };
+            video.onwaiting = video.onpause = showCover;
+            video.onerror = releaseVideo;
+            video.src = ad.videoUrl;
+            sidebarLink.append(video);
+          }
+        }
+        if (video) {
+          video.play().catch(function (error) {
+            // Una pausa al cambiar de pestaña puede interrumpir el arranque.
+            if (visible && error.name !== 'AbortError') releaseVideo();
+          });
+        }
+        updateImpression();
+      }
+
+      function dispose() {
+        setVisible(false);
+        cover.onload = null;
+        releaseVideo();
+      }
+      return { key, setVisible, dispose };
     }
 
     window.__rrApplyLocalSidebarAd = function (payload) {
-      var link = document.getElementById('rr-ad-banner-link');
-      if (!link) return;
-
-      var nextKey = __rrSidebarAdKey(payload);
-      if (nextKey === __rrAppliedSidebarAdKey) return;
-      __rrAppliedSidebarAdKey = nextKey;
-
-      if (!payload || !payload.mediaUrl) {
-        __rrLocalSidebarAd = null;
-        link.setAttribute(
-          'aria-label',
-          '¿Aún sin IA en tu clínica? Prueba RedVet IA 3 días gratis'
-        );
-        link.innerHTML = __rrDefaultSidebarAdHtml;
-        return;
-      }
-
-      var title = (payload.title || 'Publicidad').toString();
-      __rrLocalSidebarAd = {
-        campaignId: (payload.campaignId || '').toString(),
-        mediaUrl: (payload.mediaUrl || '').toString(),
-        targetUrl: (payload.targetUrl || '').toString(),
-        title: title,
-      };
-      link.setAttribute('aria-label', title);
-      link.innerHTML =
-        '<img src="' +
-        __rrLocalSidebarAd.mediaUrl +
-        '" alt="' +
-        title.replace(/"/g, '&quot;') +
-        '" />';
+      const ad = payload && payload.mediaUrl ? {
+        campaignId: String(payload.campaignId || ''),
+        exposureId: String(payload.exposureId || ''),
+        mediaUrl: String(payload.mediaUrl),
+        videoUrl: String(payload.videoUrl || ''),
+        targetUrl: String(payload.targetUrl || ''),
+        title: String(payload.title || 'Publicidad'),
+      } : null;
+      const key = JSON.stringify(ad);
+      if (sidebarCreative && sidebarCreative.key === key) return;
+      if (sidebarCreative) sidebarCreative.dispose();
+      __rrLocalSidebarAd = ad;
+      sidebarCreative = createSidebarCreative(ad || defaultSidebarAd, key);
+      syncSidebarVisibility();
     };
+    window.__rrApplyLocalSidebarAd(null);
 
     function looksLikeSidebarEmail(value) {
       return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
@@ -506,21 +616,16 @@
     function showAdsColumn() {
       const adRight = document.getElementById('rr-ad-right');
       if (!adRight) return;
-      if (__rrIsAdFreeUser) {
-        adRight.style.display = 'none';
-        return;
-      }
-      if (!isWindowWideEnoughForAds()) {
-        adRight.style.display = 'none';
-        return;
-      }
+      if (__rrIsAdFreeUser || !isWindowWideEnoughForAds()) return hideAdsColumn();
       adRight.style.display = 'flex';
+      syncSidebarVisibility();
     }
 
     function hideAdsColumn() {
       const adRight = document.getElementById('rr-ad-right');
       if (!adRight) return;
       adRight.style.display = 'none';
+      syncSidebarVisibility();
     }
 
     // Re-evaluar visibilidad al redimensionar la ventana.
@@ -815,7 +920,7 @@
       window.__rrFlutterStarted = true;
       try {
         var pending = _flutter.loader.loadEntrypoint({
-          entrypointUrl: "/redvet-app/main.dart.v148.js",
+          entrypointUrl: "/redvet-app/main.dart.a6dd18aa822b.js",
           onEntrypointLoaded: function (engineInitializer) {
             engineInitializer.initializeEngine({ hostElement: document.getElementById('rr-flutter-host') }).then(function (appRunner) {
               appRunner.runApp().then(function () {
