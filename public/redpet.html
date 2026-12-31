@@ -3,8 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <title>Cartilla digital de vacunas para mascotas | RedPet</title>
-    <meta name="description" content="Guarda las vacunas de cada mascota, consulta sus próximas citas y recibe recordatorios. Tú eliges qué clínicas de RedVet pueden acceder al historial.">
+    <meta name="description" content="Organiza la cartilla de vacunas de cada mascota. Consulta citas y recordatorios en RedPet y elige qué clínicas de RedVet pueden ver el historial compartido.">
     <link rel="canonical" href="https://redredsg.com/redpet.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:site_name" content="RedRedSG">
+    <meta property="og:title" content="Cartilla digital de vacunas para mascotas | RedPet">
+    <meta property="og:description" content="Organiza la cartilla de vacunas de cada mascota. Consulta citas y recordatorios en RedPet y elige qué clínicas de RedVet pueden ver el historial compartido.">
+    <meta property="og:url" content="https://redredsg.com/redpet.html">
+    <meta property="og:image" content="https://redredsg.com/branding/icons/redpet/redpet-symbol-512.png">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta property="og:image:alt" content="Logo de RedPet SG">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -23,8 +33,9 @@
       "@type": "SoftwareApplication",
       "@id": "https://redredsg.com/redpet.html#app",
       "name": "RedPet",
+      "alternateName": "RedPet SG",
       "url": "https://redredsg.com/redpet.html",
-      "description": "Guarda las vacunas de cada mascota, consulta sus próximas citas y recibe recordatorios. Tú eliges qué clínicas de RedVet pueden acceder al historial.",
+      "description": "Organiza la cartilla de vacunas de cada mascota. Consulta citas y recordatorios en RedPet y elige qué clínicas de RedVet pueden ver el historial compartido.",
       "publisher": {
         "@id": "https://redredsg.com/#organizacion"
       },
@@ -34,10 +45,21 @@
       ],
       "applicationCategory": "LifestyleApplication",
       "image": "https://redredsg.com/branding/icons/redpet/redpet-symbol-256.png",
-      "downloadUrl": [
+      "installUrl": [
         "https://play.google.com/store/apps/details?id=com.redredrf.redpet",
-        "https://apps.apple.com/us/app/redpet-sg/id6747598625"
-      ]
+        "https://apps.apple.com/mx/app/redpet-sg/id6747598625"
+      ],
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.redredrf.redpet",
+        "https://apps.apple.com/mx/app/redpet-sg/id6747598625"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "name": "Descarga gratuita en App Store México",
+        "price": "0",
+        "priceCurrency": "MXN",
+        "url": "https://apps.apple.com/mx/app/redpet-sg/id6747598625"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -219,8 +241,8 @@
         }
         .subtitle-detail {
             display: block;
-            font-size: 0.78rem;
-            line-height: 1.34;
+            font-size: 1rem;
+            line-height: 1.48;
             margin-bottom: 0.5rem;
         }
         .subtitle-highlight {
@@ -233,9 +255,13 @@
         }
 
         .download-section {
-            margin: 3rem 0;
+            margin: 1.5rem 0;
         }
 
+        .store-id { color: #334155; font-size: 1rem; margin: 0 0 .8rem; }
+        .store-market { margin: .8rem auto 0; line-height: 1.5; font-size: .92rem; }
+        .store-market a { color: #075995; text-decoration: underline; text-underline-offset: 3px; }
+        .store-market a:focus-visible, .download-buttons a:focus-visible { outline: 3px solid #075995; outline-offset: 4px; }
         .download-buttons {
             display: flex;
             gap: 1.2rem;
@@ -484,7 +510,7 @@
                 font-size: 0.775rem;
             }
             .subtitle-detail {
-                font-size: 0.65rem;
+                font-size: 0.94rem;
             }
             .subtitle-highlight {
                 font-size: 0.75rem;
@@ -540,7 +566,8 @@
             }
 
             .app-hero h1 {
-                font-size: 2rem;
+                overflow-wrap: anywhere;
+                font-size: clamp(1.5rem, 7.25vw, 2rem);
             }
 
             .content-section {
@@ -722,27 +749,29 @@
                 </div>
                 <div class="subtitle">
                     <h1 class="subtitle-main">RedPet, cartilla digital para mascotas</h1>
-                    <p class="subtitle-detail">Guarda las vacunas de cada mascota, consulta sus próximas citas y recibe recordatorios. Tú eliges qué clínicas de RedVet pueden acceder al historial.</p>
+                    <p class="subtitle-detail">Organiza la cartilla de vacunas de cada mascota. Consulta citas y recordatorios en RedPet y elige qué clínicas de RedVet pueden ver el historial compartido.</p>
                 </div>
                 
                 <div class="download-section">
+                    <p class="store-id">Busca <strong>RedPet SG</strong> en tu tienda de aplicaciones. La descarga en App Store México es gratuita.</p>
                     <div class="download-buttons">
-                        <a href="https://play.google.com/store/apps/details?id=com.redredrf.redpet" target="_blank" class="download-btn" style="cursor: pointer; opacity: 1;">
+                        <a href="https://play.google.com/store/apps/details?id=com.redredrf.redpet" rel="noopener" aria-label="RedPet SG en Google Play" target="_blank" class="download-btn" style="cursor: pointer; opacity: 1;">
                             <i class="fab fa-google-play"></i>
                             <div class="store-info">
-                                <span class="store-name">Disponible en</span>
+                                <span class="store-name">Android</span>
                                 <span class="store-platform">Google Play</span>
                             </div>
                         </a>
                         
-                        <a href="https://apps.apple.com/us/app/redpet-sg/id6747598625" target="_blank" class="download-btn" style="cursor: pointer; opacity: 1;">
+                        <a href="https://apps.apple.com/mx/app/redpet-sg/id6747598625" rel="noopener" aria-label="RedPet SG en App Store México" target="_blank" class="download-btn" style="cursor: pointer; opacity: 1;">
                             <i class="fab fa-app-store-ios"></i>
                             <div class="store-info">
-                                <span class="store-name">Descarga en</span>
+                                <span class="store-name">México</span>
                                 <span class="store-platform">App Store</span>
                             </div>
                         </a>
                     </div>
+                    <p class="store-market"><a href="https://apps.apple.com/us/app/redpet-sg/id6747598625" target="_blank" rel="noopener">App Store de Estados Unidos</a></p>
                 </div>
                 <div style="margin-top: 1rem; display: flex; justify-content: center;">
                     <a href="/redpet-guia.html" target="_blank" rel="noopener" class="download-btn" style="cursor: pointer; opacity: 1;">
@@ -758,7 +787,7 @@
             <h2 class="section-title">Cómo funciona RedPet</h2>
             <nav aria-label="Recursos de RedPet"><a href="/redpet-guia.html">Guía de RedPet</a> · <a href="/privacy.html">Privacidad</a> · <a href="/articulo-explicar-redpet-clientes-clinica.html">RedPet en la consulta</a></nav>
             <div class="section-content">
-                <p><strong><span style="color: #dc1a22;">Red</span><span style="color: #1d89e4;">Pet</span></strong> forma parte del ecosistema tecnológico <strong><span style="color: #dc1a22;">Red</span><span style="color: #a80909;">Red</span> SG</strong> y ha sido desarrollada como una herramienta integral de gestión de salud animal para propietarios de mascotas. Su diseño está orientado a facilitar la organización, el seguimiento clínico y la interoperabilidad de los datos médicos entre usuario y profesional veterinario. La aplicación permite registrar y acceder a historiales clínicos, coordinar citas y compartir información de manera selectiva con clínicas previamente autorizadas.</p>
+                <p>En <strong>RedPet SG</strong> puedes llevar una cartilla por mascota y registrar atenciones aunque tu veterinario todavía no use RedVet. Si la clínica trabaja con RedVet, revisa con recepción que la ficha de tu mascota esté vinculada a tu cuenta.</p>
             </div>
         </section>
 
@@ -767,28 +796,28 @@
             <h2 class="section-title">Funcionalidades Principales</h2>
             <div class="features-grid">
                 <div class="feature-item">
-                    <h4><i class="fas fa-user-md"></i> Perfiles Veterinarios</h4>
-                    <p>Creación y actualización de perfiles veterinarios para cada mascota con información detallada y personalizada.</p>
+                    <h4><i class="fas fa-user-md"></i> Mis mascotas</h4>
+                    <p>Crea una ficha para cada mascota. Antes de añadir otra, comprueba si ya aparece en tu cuenta.</p>
                 </div>
                 
                 <div class="feature-item">
                     <h4><i class="fas fa-clipboard-list"></i> Historial Clínico</h4>
-                    <p>Visualización estructurada del historial clínico, incluyendo vacunas, desparasitaciones, intervenciones quirúrgicas y pruebas diagnósticas.</p>
+                    <p>Selecciona la mascota y pulsa <strong>Ver historial</strong> para consultar sus registros disponibles por fecha y tipo de atención.</p>
                 </div>
                 
                 <div class="feature-item">
-                    <h4><i class="fas fa-notes-medical"></i> Registro Externo</h4>
-                    <p>Registro de atenciones veterinarias externas no documentadas en <strong><span style="color: #dc1a22;">Red</span><span style="color: #1d89e4;">Vet</span></strong>, para mantener la continuidad de la información.</p>
+                    <h4><i class="fas fa-notes-medical"></i> Cartilla de vacunas</h4>
+                    <p>Puedes anotar las dosis a mano. Si tienes disponible el <a href="/redpet-guia.html#escanear-vacunas"><u>escaneo de cartilla</u></a>, revisa los datos de la foto antes de guardar y evita duplicados.</p>
                 </div>
                 
                 <div class="feature-item">
                     <h4><i class="fas fa-shield-alt"></i> Control de Acceso</h4>
-                    <p>Sistema de autorización/revocación de acceso para clínicas, con trazabilidad del historial de permisos.</p>
+                    <p>En <a href="/redpet-guia.html#gestion-clinicas"><u>Autorizar Clínicas</u></a> puedes revisar las clínicas autorizadas y retirar una autorización.</p>
                 </div>
                 
                 <div class="feature-item">
-                    <h4><i class="fas fa-calendar-alt"></i> Agenda Inteligente</h4>
-                    <p>Agenda de citas y recordatorios automatizados para procedimientos futuros con sincronización de calendario.</p>
+                    <h4><i class="fas fa-calendar-alt"></i> Citas y recordatorios</h4>
+                    <p>En <a href="/redpet-guia.html#recordatorios"><u>Recordatorios</u></a> revisa las citas vinculadas y las próximas fechas. Una anotación personal no reserva una consulta.</p>
                 </div>
                 
                 <div class="feature-item">
@@ -800,21 +829,21 @@
 
         <!-- Advantages Section -->
         <section class="content-section">
-            <h2 class="section-title">Ventajas Diferenciales</h2>
+            <h2 class="section-title">Antes de acudir a consulta</h2>
             <ul class="advantages-list">
-                <li>Acceso permanente a la información clínica desde cualquier dispositivo con conectividad</li>
-                <li>Centralización de registros que favorece la toma de decisiones clínicas informadas</li>
-                <li>Autonomía y control total por parte del usuario sobre el flujo de información</li>
-                <li>Compatibilidad con <strong><span style="color: #dc1a22;">Red</span><span style="color: #1d89e4;">Vet</span></strong>, optimizando el intercambio de datos entre paciente y proveedor</li>
+                <li>Comprueba el nombre de la mascota y la fecha de la última visita.</li>
+                <li>Revisa las vacunas registradas y las próximas fechas.</li>
+                <li>Confirma el día, la hora y la sucursal con recepción si hay dudas.</li>
+                <li>Si la clínica usa RedVet, comprueba que le hayas dado autorización antes de compartir el historial.</li>
             </ul>
         </section>
 
         <!-- Target User Section -->
         <section class="content-section">
-            <h2 class="section-title">Perfil de Usuario</h2>
+            <h2 class="section-title">¿Para quién es RedPet?</h2>
             <div class="section-content">
-                <p><strong><span style="color: #dc1a22;">Red</span><span style="color: #1d89e4;">Pet</span></strong> está dirigida a propietarios de mascotas con interés en mantener un seguimiento digitalizado y sistemático de la salud de sus animales. Estudiantes, familias con varios animales y usuarios con conocimiento básico en tecnologías móviles podrán beneficiarse de su diseño centrado en la usabilidad y la seguridad de los datos.</p>
-                <p>También resulta especialmente útil para personas que se encargan del cuidado de mascotas de otros (por ejemplo, familiares o cuidadores) y necesitan disponer de la información siempre accesible y actualizada, sin depender de papeles o conversaciones aisladas.</p>
+                <p>RedPet es la aplicación para propietarios. Puedes separar las cartillas de varias mascotas, incluso si las atienden clínicas diferentes.</p>
+                <p>Si buscas organizar la agenda de tu equipo, las consultas y el inventario de una clínica, conoce <a href="/redvet.html"><u>RedVet para profesionales</u></a>.</p>
             </div>
         </section>
 
@@ -822,14 +851,14 @@
         <section class="content-section">
             <h2 class="section-title">Cómo puedes usar RedPet en tu día a día</h2>
             <div class="section-content">
-                <p>La aplicación está pensada para acompañarte en las tareas habituales de cuidado de tu mascota, no solo para guardar información de manera pasiva. Algunos ejemplos de uso cotidiano son:</p>
+                <p>Después de una visita puedes seguir estos pasos.</p>
                 <ul class="advantages-list">
-                    <li>Registrar cada visita al veterinario con notas rápidas sobre lo que te han explicado.</li>
-                    <li>Guardar fotos de análisis, radiografías o informes que quieras tener siempre a mano.</li>
+                    <li>Comprobar si la atención ya figura en el historial.</li>
+                    <li>Registrar las atenciones que falten a partir de la documentación que te dio tu veterinario.</li>
                     <li>Configurar recordatorios para vacunas, desparasitaciones y revisiones periódicas.</li>
                     <li>Consultar el historial antes de una nueva visita para no olvidar detalles importantes.</li>
                 </ul>
-                <p>Con el tiempo, toda esa información se convierte en una historia clínica completa que te ayuda a entender mejor la evolución de la salud de tu mascota.</p>
+                <p>Si falta una cita, pide a la clínica que compruebe los datos y la vinculación antes de crear otra.</p>
             </div>
         </section>
 
@@ -845,7 +874,7 @@
                     <li><strong>Conecta con tu clínica:</strong> cuando tu veterinario utilice <strong><span style="color: #dc1a22;">Red</span><span style="color: #1d89e4;">Vet</span></strong>, podrás autorizarle el acceso para que ambas partes compartan información clínica de forma segura.</li>
                     <li><strong>Activa recordatorios:</strong> configura avisos para no olvidar fechas clave como vacunas anuales, controles de peso o analíticas.</li>
                 </ol>
-                <p>En pocos minutos tendrás una base sólida desde la que seguir registrando todo lo importante a lo largo de la vida de tu mascota.</p>
+                <p>Para recibir avisos, revisa los permisos de notificaciones en tu teléfono.</p>
             </div>
         </section>
 
@@ -858,9 +887,9 @@
                 <h3>¿Puedo usarla con varias mascotas?</h3>
                 <p>Sí. La aplicación permite gestionar múltiples mascotas desde la misma cuenta, con historiales separados para que puedas consultar la información de cada una sin confusiones.</p>
                 <h3>¿Qué pasa si cambio de veterinario?</h3>
-                <p>Sigues manteniendo el control de tus datos. Podrás decidir con qué clínica compartes la información en cada momento y qué parte del historial quieres mostrar.</p>
-                <h3>¿La información está segura?</h3>
-                <p>El diseño de la app prioriza la seguridad y la privacidad. Tu cuenta está protegida mediante credenciales personales y tú decides qué profesionales pueden acceder a los datos de tus mascotas y durante cuánto tiempo.</p>
+                <p>En <a href="/redpet-guia.html#gestion-clinicas"><u>Autorizar Clínicas</u></a> puedes retirar el permiso a la clínica anterior y autorizar a la nueva si utiliza RedVet. La clínica anterior puede seguir consultando los registros que creó.</p>
+                <h3>¿Qué información puedo consultar?</h3>
+                <p>En RedPet puedes ver los registros disponibles para tu cuenta. Los registros exclusivos de la clínica no aparecen en tu historial. Consulta el <a href="/privacy.html"><u>aviso de privacidad</u></a> o pide <a href="/soporte-redpet.html"><u>ayuda con tu cuenta</u></a>.</p>
             </div>
         </section>
     </main>

@@ -493,6 +493,18 @@
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
   <noscript><style>.toc-toggle{display:none}</style></noscript>
+  <style>
+    .rv-player{position:relative;min-width:0;width:100%;max-width:100%;aspect-ratio:16/9;min-height:200px;background:#0f223e;border-radius:.8rem;overflow:hidden}
+    .rv-cover{position:absolute;inset:0;display:flex;box-sizing:border-box;align-items:center;justify-content:center;gap:1rem;width:100%;height:100%;padding:0;border:none;color:#fff;background:transparent;font:inherit;cursor:pointer;text-decoration:none;container-type:inline-size}
+    .rv-action{display:inline-flex;align-items:center;justify-content:center;gap:.65em;padding:.8em 1.25em;border-radius:2em;background:#fff;color:#112d49;box-shadow:0 2px 9px #061b3666;font:700 clamp(.81rem,3.4cqw,1.05rem)/1.25 Inter,Arial,sans-serif}
+    .rv-action::before{content:"";border-style:solid;border-width:.49em 0 .49em .83em;border-color:transparent transparent transparent #c81724}
+    .rv-cover:hover .rv-action{background:#ddf0ff}
+    .rv-cover:focus-visible{outline:4px solid white;outline-offset:-7px;box-shadow:inset 0 0 0 10px #0962a0}
+    .rv-cover{background:radial-gradient(ellipse at 100% 0,#0f678c,transparent 66%),#0e2749;text-align:center;flex-direction:column;gap:clamp(.6rem,2vw,1.6rem)}
+    .rv-cover small{color:#b9e7ff;letter-spacing:.12em;text-transform:uppercase;font:700 clamp(.68rem,3cqw,.95rem)/1.2 Inter,Arial,sans-serif}
+    .rv-cover strong{display:block;max-width:88%;text-wrap:balance;font:800 clamp(1rem,5.1cqw,2.2rem)/1.16 Inter,Arial,sans-serif}
+    .cards .rv-direct{font-size:.9rem;color:#075995;text-decoration:underline;text-underline-offset:3px}
+  </style>
 </head>
 <body class="p-0 sm:p-0">
 
@@ -658,9 +670,10 @@
                 </div>
             </div>
             <div class="mt-4">
-                <p class="text-gray-700 font-semibold mb-2">Video explicativo: Acceso y seguridad</p>
-                <div class="relative" style="padding-bottom:56.25%;height:0;overflow:hidden;border-radius:0.75rem;">
-                    <iframe loading="lazy" src="https://www.youtube.com/embed/Sr_NWRihpo8?rel=0" title="Acceso y seguridad en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <p class="text-gray-700 font-semibold mb-2">Video explicativo: Acceso y seguridad · <a class="rv-direct" href="https://youtu.be/Sr_NWRihpo8" target="_blank" rel="noopener" aria-label="Ver en YouTube. Registrar mi clínica">Ver en YouTube</a></p>
+                <div class="relative rv-player">
+                    <a class="rv-cover" href="https://youtu.be/Sr_NWRihpo8" target="_blank" rel="noopener" aria-label="Ver en YouTube. Registrar mi clínica"><small>RedVet · Tutorial 01</small><strong>Registrar mi clínica</strong><span class="rv-action">Ver en YouTube</span></a>
+                    <template><iframe loading="lazy" src="https://www.youtube.com/embed/Sr_NWRihpo8?rel=0" title="Acceso y seguridad en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></template>
                 </div>
             </div>
 
@@ -677,9 +690,10 @@
             </div>
 
             <div class="mt-4">
-                <p class="text-gray-700 font-semibold mb-2">Video explicativo: Configuración de la clínica</p>
-                <div class="relative" style="padding-bottom:56.25%;height:0;overflow:hidden;border-radius:0.75rem;">
-                    <iframe loading="lazy" src="https://www.youtube.com/embed/dD5f2_F4Y84?rel=0" title="Configuración de la clínica en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <p class="text-gray-700 font-semibold mb-2">Video explicativo: Configuración de la clínica · <a class="rv-direct" href="https://youtu.be/dD5f2_F4Y84" target="_blank" rel="noopener" aria-label="Ver en YouTube. Completar los datos de mi clínica">Ver en YouTube</a></p>
+                <div class="relative rv-player">
+                    <a class="rv-cover" href="https://youtu.be/dD5f2_F4Y84" target="_blank" rel="noopener" aria-label="Ver en YouTube. Completar los datos de mi clínica"><small>RedVet · Tutorial 02</small><strong>Completar los datos de mi clínica</strong><span class="rv-action">Ver en YouTube</span></a>
+                    <template><iframe loading="lazy" src="https://www.youtube.com/embed/dD5f2_F4Y84?rel=0" title="Configuración de la clínica en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></template>
                 </div>
             </div>
 
@@ -698,9 +712,10 @@
             </div>
         </div>
         <div class="section-container mt-2 mb-4">
-            <p class="text-gray-700 font-semibold mb-2">Video explicativo: Gestión de empleados</p>
-            <div class="relative" style="padding-bottom:56.25%;height:0;overflow:hidden;border-radius:0.75rem;">
-                <iframe loading="lazy" src="https://www.youtube.com/embed/UZrVFpibsf4?rel=0" title="Gestión de empleados en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            <p class="text-gray-700 font-semibold mb-2">Video explicativo: Gestión de empleados · <a class="rv-direct" href="https://youtu.be/UZrVFpibsf4" target="_blank" rel="noopener" aria-label="Ver en YouTube. Gestionar empleados">Ver en YouTube</a></p>
+            <div class="relative rv-player">
+                <a class="rv-cover" href="https://youtu.be/UZrVFpibsf4" target="_blank" rel="noopener" aria-label="Ver en YouTube. Gestionar empleados"><small>RedVet · Tutorial 03</small><strong>Gestionar empleados</strong><span class="rv-action">Ver en YouTube</span></a>
+                <template><iframe loading="lazy" src="https://www.youtube.com/embed/UZrVFpibsf4?rel=0" title="Gestión de empleados en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></template>
             </div>
         </div>
         
@@ -733,9 +748,10 @@
                 <li><strong>Historial veterinario.</strong> Revisa los registros disponibles por fecha y tipo de atención. Para editarlos deben haber pasado menos de 24 horas desde su creación y necesitas el permiso clínico correspondiente en la clínica y sede de origen.</li>
             </ul>
             <div class="mt-4">
-                <p class="text-gray-700 font-semibold mb-2">Video explicativo: Gestión de clientes y mascotas</p>
-                <div class="relative" style="padding-bottom:56.25%;height:0;overflow:hidden;border-radius:0.75rem;">
-                    <iframe loading="lazy" src="https://www.youtube.com/embed/Sk_26zNzyMg?rel=0" title="Gestión de clientes y mascotas en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <p class="text-gray-700 font-semibold mb-2">Video explicativo: Gestión de clientes y mascotas · <a class="rv-direct" href="https://youtu.be/Sk_26zNzyMg" target="_blank" rel="noopener" aria-label="Ver en YouTube. Registrar a un cliente y su mascota">Ver en YouTube</a></p>
+                <div class="relative rv-player">
+                    <a class="rv-cover" href="https://youtu.be/Sk_26zNzyMg" target="_blank" rel="noopener" aria-label="Ver en YouTube. Registrar a un cliente y su mascota"><small>RedVet · Tutorial 04</small><strong>Registrar a un cliente y su mascota</strong><span class="rv-action">Ver en YouTube</span></a>
+                    <template><iframe loading="lazy" src="https://www.youtube.com/embed/Sk_26zNzyMg?rel=0" title="Gestión de clientes y mascotas en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></template>
                 </div>
             </div>
         </div>
@@ -775,15 +791,17 @@
             </ul>
             <div class="mt-4 space-y-4">
                 <div>
-                    <p class="text-gray-700 font-semibold mb-2">Video explicativo: Flujo de consulta (Parte 1)</p>
-                    <div class="relative" style="padding-bottom:56.25%;height:0;overflow:hidden;border-radius:0.75rem;">
-                        <iframe loading="lazy" src="https://www.youtube.com/embed/C4-WwL_3cYg?rel=0" title="Flujo de consulta en RedVet - Parte 1" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <p class="text-gray-700 font-semibold mb-2">Video explicativo: Flujo de consulta (Parte 1) · <a class="rv-direct" href="https://youtu.be/C4-WwL_3cYg" target="_blank" rel="noopener" aria-label="Ver en YouTube. Crear una consulta, una prueba y una receta">Ver en YouTube</a></p>
+                    <div class="relative rv-player">
+                        <a class="rv-cover" href="https://youtu.be/C4-WwL_3cYg" target="_blank" rel="noopener" aria-label="Ver en YouTube. Crear una consulta, una prueba y una receta"><small>RedVet · Tutorial 05</small><strong>Crear una consulta, una prueba y una receta</strong><span class="rv-action">Ver en YouTube</span></a>
+                        <template><iframe loading="lazy" src="https://www.youtube.com/embed/C4-WwL_3cYg?rel=0" title="Flujo de consulta en RedVet - Parte 1" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></template>
                     </div>
                 </div>
                 <div>
-                    <p class="text-gray-700 font-semibold mb-2">Video explicativo: Flujo de consulta (Parte 2)</p>
-                    <div class="relative" style="padding-bottom:56.25%;height:0;overflow:hidden;border-radius:0.75rem;">
-                        <iframe loading="lazy" src="https://www.youtube.com/embed/4GF9K7oFAeg?rel=0" title="Flujo de consulta en RedVet - Parte 2" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    <p class="text-gray-700 font-semibold mb-2">Video explicativo: Flujo de consulta (Parte 2) · <a class="rv-direct" href="https://youtu.be/4GF9K7oFAeg" target="_blank" rel="noopener" aria-label="Ver en YouTube. Registrar una vacuna y una desparasitación">Ver en YouTube</a></p>
+                    <div class="relative rv-player">
+                        <a class="rv-cover" href="https://youtu.be/4GF9K7oFAeg" target="_blank" rel="noopener" aria-label="Ver en YouTube. Registrar una vacuna y una desparasitación"><small>RedVet · Tutorial 06</small><strong>Registrar una vacuna y una desparasitación</strong><span class="rv-action">Ver en YouTube</span></a>
+                        <template><iframe loading="lazy" src="https://www.youtube.com/embed/4GF9K7oFAeg?rel=0" title="Flujo de consulta en RedVet - Parte 2" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></template>
                     </div>
                 </div>
             </div>
@@ -824,9 +842,10 @@
             </div>
             <div class="mt-4">
                 <p class="text-gray-700 font-semibold mb-2"><a class="guia-vinculo" href="/agenda-veterinaria-sucursales.html#revision">Lista imprimible para empezar el turno</a> · <a class="guia-vinculo" href="/redvet-chatgpt.html#primera-prueba">Consultar la agenda con ChatGPT</a></p>
-                <p class="text-gray-700 font-semibold mb-2">Tutorial de RedVet sobre recordatorios y citas</p>
-                <div class="relative" style="padding-bottom:56.25%;height:0;overflow:hidden;border-radius:0.75rem;">
-                    <iframe loading="lazy" src="https://www.youtube.com/embed/UmUpUqm5Atc?rel=0" title="Calendario y citas en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <p class="text-gray-700 font-semibold mb-2">Tutorial de RedVet sobre recordatorios y citas · <a class="rv-direct" href="https://youtu.be/UmUpUqm5Atc" target="_blank" rel="noopener" aria-label="Ver en YouTube. Recordatorios, citas y usuario predeterminado">Ver en YouTube</a></p>
+                <div class="relative rv-player">
+                    <a class="rv-cover" href="https://youtu.be/UmUpUqm5Atc" target="_blank" rel="noopener" aria-label="Ver en YouTube. Recordatorios, citas y usuario predeterminado"><small>RedVet · Tutorial 07</small><strong>Recordatorios, citas y usuario predeterminado</strong><span class="rv-action">Ver en YouTube</span></a>
+                    <template><iframe loading="lazy" src="https://www.youtube.com/embed/UmUpUqm5Atc?rel=0" title="Calendario y citas en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></template>
                 </div>
             </div>
         </div>
@@ -871,9 +890,10 @@
                 </div>
             </div>
             <div class="mt-4">
-                <p class="text-gray-700 font-semibold mb-2">Video explicativo: Configuración avanzada</p>
-                <div class="relative" style="padding-bottom:56.25%;height:0;overflow:hidden;border-radius:0.75rem;">
-                    <iframe loading="lazy" src="https://www.youtube.com/embed/6AIwK2kLD-U?rel=0" title="Configuración avanzada en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <p class="text-gray-700 font-semibold mb-2">Video explicativo: Configuración avanzada · <a class="rv-direct" href="https://youtu.be/6AIwK2kLD-U" target="_blank" rel="noopener" aria-label="Ver en YouTube. Ajustes de RedVet">Ver en YouTube</a></p>
+                <div class="relative rv-player">
+                    <a class="rv-cover" href="https://youtu.be/6AIwK2kLD-U" target="_blank" rel="noopener" aria-label="Ver en YouTube. Ajustes de RedVet"><small>RedVet · Tutorial 08</small><strong>Ajustes de RedVet</strong><span class="rv-action">Ver en YouTube</span></a>
+                    <template><iframe loading="lazy" src="https://www.youtube.com/embed/6AIwK2kLD-U?rel=0" title="Configuración avanzada en RedVet" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></template>
                 </div>
             </div>
         </div>
@@ -972,5 +992,28 @@
         })();
     </script>
   <script src="/js/site-header-scroll.js?v=20261205"></script>
+  <script>
+    // El enlace funciona solo. Al activar el botón se carga un único reproductor.
+    document.querySelectorAll('.rv-player').forEach(box => {
+      const link = box.querySelector('.rv-cover');
+      const source = box.querySelector('template');
+      if (!link || !source || !source.content || !box.replaceChildren) return;
+      const frame = source.content.querySelector('iframe');
+      if (!frame) return;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'rv-cover';
+      button.setAttribute('aria-label', 'Cargar video de YouTube en esta página. ' + frame.title);
+      button.append(...link.childNodes);
+      button.querySelector('.rv-action').textContent = 'Cargar video';
+      button.addEventListener('click', () => {
+        const player = frame.cloneNode(true);
+        player.loading = 'eager';
+        box.replaceChildren(player);
+        player.focus({preventScroll:true});
+      }, {once:true});
+      link.replaceWith(button);
+    });
+  </script>
 </body>
 </html>

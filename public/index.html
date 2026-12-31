@@ -23,6 +23,7 @@
 }
     </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preload" as="image" type="image/webp" href="/images/landing-nueva/chatgpt-clinica-e861a760.webp" fetchpriority="high">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4907681299222830" crossorigin="anonymous"></script>
 
   <!-- Meta Pixel Code -->
@@ -379,6 +380,7 @@
     }
 
     .hero-media {
+      width: 100%;
       display: grid;
       grid-template-columns: 1fr;
       gap: 1rem;
@@ -649,6 +651,9 @@
     }
 
     .redvet-row .gallery-card {
+      width: 100%;
+      min-width: 0;
+      align-self: center;
       aspect-ratio: 1 / 1;
     }
     #redvet .redvet-row .feature,
@@ -898,6 +903,15 @@
     }
 
 
+    @media (min-width: 641px) and (max-width: 795px) {
+      .redvet-row,
+      .redvet-row.image-left { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+      #redvet .redvet-row .feature h3,
+      #redtpv .redvet-row .feature h3 { font-size: 1.6rem; }
+      #redvet .redvet-row .feature p,
+      #redtpv .redvet-row .feature p { font-size: 1rem; }
+    }
+
     @media (max-width: 640px) {
       .hero-grid { grid-template-columns: 1fr; }
       .hero-copy { min-height: auto; }
@@ -945,7 +959,7 @@
   </header>
 
   <main>
-    <section id="inicio" class="reveal">
+    <section id="inicio" class="reveal in-instant">
       <div class="container hero-grid">
         <a class="hero-ads-banner" href="/redvet-chatgpt.html">
           <span class="hero-ads-copy-zone">
@@ -958,7 +972,7 @@
             <span class="hero-ads-fakebtn">Ver cómo se conecta</span>
           </span>
           <span class="hero-ads-image-zone">
-            <img width="1024" height="576" src="/images/landing-nueva/chatgpt-clinica.jpg?v=20261120" alt="Videoguía: tu clínica veterinaria con ChatGPT y RedVet">
+            <picture style="display:contents"><source type="image/webp" srcset="/images/landing-nueva/chatgpt-clinica-e861a760.webp"><img fetchpriority="high" width="1024" height="576" src="/images/landing-nueva/chatgpt-clinica.jpg?v=20261120" alt="Videoguía: tu clínica veterinaria con ChatGPT y RedVet"></picture>
           </span>
         </a>
         <div class="hero-copy">
@@ -967,8 +981,8 @@
           <p>Gestiona tu clínica con RedVet, organiza las vacunas de tus mascotas con RedPet y lleva las ventas e inventario de tu negocio con RedTPV.</p>
         </div>
         <div class="hero-media">
-          <div class="media-card"><img width="1024" height="764" src="images/landing-nueva/veterinario-pc.png" alt="Veterinario usando RedVet en ordenador"></div>
-          <div class="media-card"><img width="674" height="674" src="images/landing-nueva/veterinario-telefono.png" alt="Veterinario usando RedVet en teléfono"></div>
+          <div class="media-card"><picture style="display:contents"><source type="image/webp" srcset="images/landing-nueva/veterinario-pc-ffaeebbe.webp"><img decoding="async" loading="lazy" width="1024" height="764" src="images/landing-nueva/veterinario-pc.png" alt="Veterinario usando RedVet en ordenador"></picture></div>
+          <div class="media-card"><picture style="display:contents"><source type="image/webp" srcset="images/landing-nueva/veterinario-telefono-5a3d827b.webp"><img fetchpriority="low" decoding="async" loading="lazy" width="674" height="674" src="images/landing-nueva/veterinario-telefono.png" alt="Veterinario usando RedVet en teléfono"></picture></div>
         </div>
       </div>
     </section>
@@ -987,7 +1001,7 @@
         </div>
         <div class="redvet-rows">
           <div class="redvet-row image-left">
-            <figure class="gallery-card"><img width="1024" height="1024" loading="lazy" decoding="async" src="images/landing-nueva/redvet-ia-real.png" alt="IA clínica en RedVet"></figure>
+            <figure class="gallery-card"><picture style="display:contents"><source type="image/webp" srcset="images/landing-nueva/redvet-ia-real-0e4ee2c5.webp"><img fetchpriority="low" width="1024" height="1024" loading="lazy" decoding="async" src="images/landing-nueva/redvet-ia-real.png" alt="IA clínica en RedVet"></picture></figure>
             <article class="feature">
               <h3>Deja que la <span class="brand-word brand-red-main">IA</span> trabaje para ti</h3>
               <p><strong>Haz clic</strong> en el botón <span class="brand-word brand-red-main">IA</span> y te proporcionará <strong>3 diagnósticos</strong> diferenciales, <strong>3 tratamientos</strong> y te <strong>interpretará los análisis.</strong></p>
@@ -997,32 +1011,32 @@
           <div class="redvet-row">
             <article class="feature">
               <h3>El historial clínico en tu mano</h3>
-              <p><strong>Incluso si es la primera vez que atiendes al cliente</strong>, solo tiene que autorizarte desde su app <span class="brand-word brand-red-main">Red</span><span class="brand-word brand-blue">Pet</span> para compartir todo el historial de su mascota.</p>
+              <p>Cuando el propietario autoriza a tu clínica desde <strong>RedPet</strong>, puedes consultar los antecedentes compartidos de su mascota desde la primera visita. Los registros exclusivos de otra clínica permanecen reservados.</p>
             </article>
-            <figure class="gallery-card"><img width="1024" height="1024" loading="lazy" decoding="async" src="images/landing-nueva/redvet-perro-real.png" alt="Ficha de mascota RedVet"></figure>
+            <figure class="gallery-card"><picture style="display:contents"><source type="image/webp" srcset="images/landing-nueva/redvet-perro-real-fa0e0101.webp"><img fetchpriority="low" width="1024" height="1024" loading="lazy" decoding="async" src="images/landing-nueva/redvet-perro-real.png" alt="Ficha de mascota RedVet"></picture></figure>
           </div>
 
           <div class="redvet-row image-left">
-            <figure class="gallery-card"><img width="1024" height="1024" loading="lazy" decoding="async" src="images/landing-nueva/redvet-receta-real.png" alt="Recetas RedVet"></figure>
+            <figure class="gallery-card"><picture style="display:contents"><source type="image/webp" srcset="images/landing-nueva/redvet-receta-real-30650543.webp"><img fetchpriority="low" width="1024" height="1024" loading="lazy" decoding="async" src="images/landing-nueva/redvet-receta-real.png" alt="Recetas RedVet"></picture></figure>
             <article class="feature">
-              <h3>Recetas generadas en automático</h3>
-              <p>Al crear una consulta, las recetas se comparten al instante con el cliente en <span class="brand-word brand-red-main">Red</span><span class="brand-word brand-blue">Pet</span>. <strong>Los certificados se crean con un clic,</strong> tomando en cuenta vacunas y desparasitaciones.</p>
+              <h3>Recetas y certificados</h3>
+              <p>Prepara recetas desde la consulta y genera certificados a partir de la información registrada sobre vacunas y desparasitaciones.</p>
             </article>
           </div>
 
           <div class="redvet-row">
             <article class="feature">
               <h3>Pruebas diagnósticas en orden</h3>
-              <p>Tanto el veterinario como el cliente siempre tendrán acceso a todas sus pruebas de laboratorio. <strong>Olvídate de almacenarlas en papel.</strong></p>
+              <p>Adjunta los resultados al expediente y revisa qué información puede consultar el propietario en RedPet.</p>
             </article>
-            <figure class="gallery-card"><img width="1024" height="1024" loading="lazy" decoding="async" src="images/landing-nueva/redvet-rx-real.png" alt="Pruebas diagnósticas RedVet"></figure>
+            <figure class="gallery-card"><picture style="display:contents"><source type="image/webp" srcset="images/landing-nueva/redvet-rx-real-e5500fa1.webp"><img fetchpriority="low" width="1024" height="1024" loading="lazy" decoding="async" src="images/landing-nueva/redvet-rx-real.png" alt="Pruebas diagnósticas RedVet"></picture></figure>
           </div>
 
           <div class="redvet-row image-left">
-            <figure class="gallery-card"><img width="1024" height="1024" loading="lazy" decoding="async" src="images/landing-nueva/redvet-agenda-real.png" alt="Agenda RedVet"></figure>
+            <figure class="gallery-card"><picture style="display:contents"><source type="image/webp" srcset="images/landing-nueva/redvet-agenda-real-48458d5d.webp"><img fetchpriority="low" width="1024" height="1024" loading="lazy" decoding="async" src="images/landing-nueva/redvet-agenda-real.png" alt="Agenda RedVet"></picture></figure>
             <article class="feature">
               <h3>Gestiona tu agenda</h3>
-              <p>Agenda citas y envíalas <strong>por WhatsApp en automático.</strong> <span class="brand-word brand-red-main">Red</span><span class="brand-word brand-blue">Vet</span> se encarga de los recordatorios de vacunas y revisiones por ti, manteniendo a los clientes informados.</p>
+              <p>En RedVet puedes <a href="/agenda-veterinaria-sucursales.html" style="color:#075995;text-decoration:underline">organizar citas y recordatorios</a> y, si lo deseas, sincronizarlos con Google Calendar. Si avisas por WhatsApp, revisa el mensaje y confirma el envío.</p>
             </article>
           </div>
         </div>
@@ -1045,13 +1059,13 @@
           <div class="redvet-row">
             <article class="feature">
               <h3>Control total de ventas y clientes</h3>
-              <p>Registra cada <strong>venta fácilmente</strong>, gestiona los pagos y lleva el control de deudas y saldos de tus clientes. <strong>Cada ticket se envía por WhatsApp</strong> y queda visible en la app <span class="brand-word brand-red-main">Red</span><span class="brand-word brand-blue">Pet</span> del cliente.</p>
+              <p>Registra ventas, pagos y saldos de tus clientes. Puedes compartir el resumen del ticket por WhatsApp. En RedPet, el propietario consulta los movimientos vinculados a su cuenta.</p>
             </article>
-            <figure class="gallery-card"><img width="1024" height="1024" loading="lazy" decoding="async" src="images/landing-nueva/redtpv-caja-real.png" alt="Panel de ventas RedTPV"></figure>
+            <figure class="gallery-card"><picture style="display:contents"><source type="image/webp" srcset="images/landing-nueva/redtpv-caja-real-8bdaed99.webp"><img fetchpriority="low" width="1024" height="1024" loading="lazy" decoding="async" src="images/landing-nueva/redtpv-caja-real.png" alt="Panel de ventas RedTPV"></picture></figure>
           </div>
 
           <div class="redvet-row image-left">
-            <figure class="gallery-card"><img width="1024" height="1024" loading="lazy" decoding="async" src="images/landing-nueva/redtpv-inventario-real.png" alt="Facturación RedTPV"></figure>
+            <figure class="gallery-card"><picture style="display:contents"><source type="image/webp" srcset="images/landing-nueva/redtpv-inventario-real-2a7f89ab.webp"><img fetchpriority="low" width="1024" height="1024" loading="lazy" decoding="async" src="images/landing-nueva/redtpv-inventario-real.png" alt="Facturación RedTPV"></picture></figure>
             <article class="feature">
               <h3>Inventario, compras y proveedores</h3>
               <p>Administra tus <strong>productos, precios y existencias</strong> desde un solo lugar. Genera automáticamente <strong>etiquetas con QR</strong>, avisa cuando hay <strong>bajo stock</strong> y permite crear <strong>órdenes de compra</strong> a proveedores.</p>
@@ -1063,11 +1077,11 @@
               <h3>Caja, estadísticas y descuentos</h3>
               <p>Realiza <strong>cierres de caja precisos</strong>. Crea estadísticas de ventas, <strong>reportes detallados</strong> por día, semana, mes o año, y configura <strong>descuentos e impuestos.</strong></p>
             </article>
-            <figure class="gallery-card"><img width="1024" height="1024" loading="lazy" decoding="async" src="images/landing-nueva/redtpv-estadisticas-real.png" alt="Inventario RedTPV"></figure>
+            <figure class="gallery-card"><picture style="display:contents"><source type="image/webp" srcset="images/landing-nueva/redtpv-estadisticas-real-40cbaa0c.webp"><img fetchpriority="low" width="1024" height="1024" loading="lazy" decoding="async" src="images/landing-nueva/redtpv-estadisticas-real.png" alt="Inventario RedTPV"></picture></figure>
           </div>
 
           <div class="redvet-row image-left">
-            <figure class="gallery-card"><img width="1024" height="1024" loading="lazy" decoding="async" src="images/landing-nueva/redtpv-seguridad-real.png" alt="Operación diaria RedTPV"></figure>
+            <figure class="gallery-card"><picture style="display:contents"><source type="image/webp" srcset="images/landing-nueva/redtpv-seguridad-real-55e514c0.webp"><img fetchpriority="low" width="1024" height="1024" loading="lazy" decoding="async" src="images/landing-nueva/redtpv-seguridad-real.png" alt="Operación diaria RedTPV"></picture></figure>
             <article class="feature">
               <h3>Control de empleados y seguridad</h3>
               <p>Asigna <strong>roles</strong> de usuario (administrador o empleado) y protege tu información con <strong>PIN de seguridad.</strong></p>
@@ -1087,35 +1101,35 @@
             </h2>
             <a class="redvet-cta" href="/redpet.html">Entrar a <span class="brand-word brand-red-main">Red</span><span class="brand-word brand-blue">Pet</span></a>
           </div>
-          <p>La app para los dueños de mascotas. Aqui tendras todo el historial de tu mascota y podras consultar los tickets de las veterinarias que usen <span class="brand-word brand-red-main">Red</span><span class="brand-word brand-blue">Vet</span></p>
+          <p>Con <strong>RedPet SG</strong> puedes organizar la cartilla de cada mascota y revisar las citas y los tickets vinculados a tu cuenta.</p>
         </div>
         <div class="products-grid">
           <article class="product-card redpet">
             <img width="1024" height="571" loading="lazy" decoding="async" src="images/landing-nueva/redpet-parque-real.png" alt="RedPet app">
             <div class="product-copy">
               <h3>Todo en un solo lugar</h3>
-            <p>Tendrás en tu bolsillo todo el historial de tus mascotas: vacunas, desparasitaciones, pruebas médicas, cirugías, consultas...</p>
+            <p>Elige una mascota para consultar sus vacunas, desparasitaciones y visitas disponibles por fecha.</p>
             </div>
           </article>
           <article class="product-card redpet">
             <img width="1024" height="571" loading="lazy" decoding="async" src="images/landing-nueva/redpet-clinica-qr-real.png" alt="Vista RedPet">
             <div class="product-copy">
             <h3>Comparte el historial de tu mascota</h3>
-            <p>Solo tienes que autorizar a la clínica para que pueda ver todo el historial de tu mascota. Aunque sea la primera vez que vas a esa veterinaria, tendrán todos los antecedentes para un diagnóstico más certero.</p>
+            <p>En <strong>Autorizar Clínicas</strong> eliges qué clínicas de RedVet pueden consultar los registros compartidos. Si retiras el permiso, la clínica puede seguir viendo los registros que creó.</p>
             </div>
           </article>
           <article class="product-card redpet">
             <img width="1024" height="571" loading="lazy" decoding="async" src="images/landing-nueva/redpet-casa-real.png" alt="Salud RedPet">
             <div class="product-copy">
               <h3>Seguimiento de salud</h3>
-            <p>Ya no te preocupes por olvidarte de las vacunas, nosotros te lo recordamos.</p>
+            <p>Consulta las <a href="/redpet-guia.html#recordatorios" style="color:#075995;text-decoration:underline">citas y próximas fechas</a> de tu mascota. Para recibir avisos, revisa los permisos de notificaciones de tu teléfono.</p>
             </div>
           </article>
           <article class="product-card redpet">
             <img width="1024" height="571" loading="lazy" decoding="async" src="images/landing-nueva/redpet-cuentas-claras-real.png" alt="Saldos y pagos en RedPet">
             <div class="product-copy">
               <h3>Las cuentas claras</h3>
-              <p>Si tu médico usa <span class="brand-word brand-red-main">Red</span><span class="brand-word brand-blue">Vet</span>, podrás consultar tus saldos, tickets y pagos sin esfuerzo en <span class="brand-word brand-red-main">Red</span><span class="brand-word brand-blue">Pet</span>.</p>
+              <p>En Mis Finanzas puedes revisar los saldos, tickets y pagos que las clínicas de RedVet hayan asociado a tu cuenta.</p>
             </div>
           </article>
         </div>

@@ -6,8 +6,9 @@
 <link rel="canonical" href="https://redredsg.com/totalcan/"><meta property="og:title" content="TotalCan · Hotel y guardería canina en Veracruz">
 <meta property="og:description" content="Conoce la alberca, el patio y a nuestros huéspedes de cuatro patas.">
 <meta property="og:image" content="https://redredsg.com/totalcan/assets/Alberca-Golden.jpg"><meta property="og:url" content="https://redredsg.com/totalcan/"><meta property="og:type" content="website">
+<link rel="preload" as="image" type="image/webp" href="assets/Alberca-Golden-a1a0191f.webp" fetchpriority="high">
 <link rel="icon" href="assets/marca.svg"><link rel="preload" href="assets/nunito.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css"><script src="site.js" defer></script>
+<link rel="stylesheet" href="style.css"><script src="site.js?v=20261230-f6" defer></script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
@@ -21,9 +22,35 @@
     "streetAddress": "Calle 6, lote 8, El Conchal",
     "addressLocality": "Alvarado",
     "addressRegion": "Veracruz",
-    "postalCode": "95250",
+    "postalCode": "95264",
     "addressCountry": "MX"
   },
+  "hasMap": "https://maps.app.goo.gl/4aNLGmX5td8ZwGJW8",
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 19.083994,
+    "longitude": -96.104192
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:30",
+      "closes": "19:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "09:30",
+      "closes": "18:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "00:00",
+      "closes": "00:00"
+    }
+  ],
   "sameAs": [
     "https://www.facebook.com/totalcan",
     "https://www.instagram.com/totalcanveracruz/"
@@ -73,6 +100,17 @@
     .rr-list .rr-head{border-top:6px solid #f67818}
     .rr-list .rr-head p{margin-top:.8rem}
     .rr-jump{margin-top:1rem;text-decoration:underline;text-underline-offset:4px;color:#006989}
+    #contacto .contact>div,#contacto address{min-width:0;max-width:30rem}
+    #contacto .contact h3{font-size:1.22rem;margin:1.35rem 0 .45rem}
+    #contacto .horario{margin:0 0 1.45rem;color:#e2f6ff;max-width:23rem;font-variant-numeric:tabular-nums}
+    #contacto .horario div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 .75rem;border-bottom:1px solid #446280;padding:.35rem 0}
+    #contacto .horario dd{margin:0;color:white;font-weight:800}
+    #contacto .mapa-nota{font-size:1rem;max-width:36ch;margin:-.6rem 0 .65rem}
+    #contacto address a{min-height:44px;text-decoration:underline;text-underline-offset:4px}
+    #contacto address a:hover{color:white}
+    #contacto a:focus-visible{outline-color:white}
+    @media(max-width:880px){#contacto .contact>div,#contacto address{width:100%;max-width:100%}}
+    @media(max-width:370px){#contacto .horario{font-size:1rem}}
     </style>
 </head>
 <body id="inicio"><header class="wrap"><a class="brand" href="#inicio"><img src="assets/marca.svg" alt="" width="70" height="70">Total<span>Can</span></a><nav id="nav" aria-label="Principal"><a href="#servicios">Servicios</a><a href="#galeria">Galería</a><a href="#preguntas">Preguntas frecuentes</a><a href="#contacto">Contacto</a></nav>
@@ -82,37 +120,37 @@
 <h1>Vacaciones<br>para <span>tu perro<svg viewBox="0 0 330 25" aria-hidden="true"><path fill="currentColor" d="M3 18Q150 -12 325 12Q334 17 322 18Q152 6 5 24Q-2 24 3 18"/></svg></span><small style="display:block;font-size:.35em;line-height:1.2;letter-spacing:normal;margin-top:1em">Hotel y guardería canina en Veracruz</small></h1>
 <p>En El Conchal, tu perro puede jugar en los patios, nadar en la alberca y descansar en su habitación.</p>
 <div class="actions"><a class="btn" href="https://wa.me/5212293255680?text=%C2%A1Hola%2C%20TotalCan!%20Me%20gustar%C3%ADa%20consultar%20disponibilidad%20para%20mi%20perro."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 17A10 10 0 1 1 7 20.6L2 22Z"/><path fill="currentColor" stroke="none" d="M8 6.5q-3 2-.5 5.8 3.6 5.1 8 5 2.4-.5 2.3-2.8L14.4 13l-1.5 1.6q-3-1.2-4-4L10 9.2 9 6.5Z"/></svg> Consultar disponibilidad</a><a href="#galeria">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div><a class="rr-jump" href="#lista-practica">Preparar la primera visita</a></div>
-<div class="scene"><div class="blob"></div><div class="frame"><img id="heroPhoto" src="assets/Alberca-Golden.jpg" width="1200" height="1200" fetchpriority="high" alt="Golden retriever en la alberca de TotalCan"></div>
+<div class="scene"><div class="blob"></div><div class="frame"><picture style="display:contents"><source type="image/webp" srcset="assets/Alberca-Golden-a1a0191f.webp"><img id="heroPhoto" src="assets/Alberca-Golden.jpg" width="1200" height="1200" fetchpriority="high" alt="Golden retriever en la alberca de TotalCan"></picture></div>
 <svg class="rays" viewBox="0 0 84 79" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" d="M8 36 17 6M32 46 59 16M48 66l29-7"/></svg>
 <div class="stamp"><svg viewBox="0 0 64 62" fill="currentColor" aria-hidden="true"><ellipse cx="21" cy="12" rx="7" ry="11" transform="rotate(-15 21 12)"/><ellipse cx="43" cy="12" rx="7" ry="11" transform="rotate(15 43 12)"/><ellipse cx="8" cy="28" rx="6.5" ry="9.5" transform="rotate(-25 8 28)"/><ellipse cx="56" cy="28" rx="6.5" ry="9.5" transform="rotate(25 56 28)"/><path d="M13 43Q32 9 51 43C60 60 45 61 37 57Q32 55 27 57C19 61 4 60 13 43"/></svg></div>
 <div class="controls"><button id="back" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button><span id="position" aria-live="polite">1 / 9</span><button id="forward" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div></section>
 <section class="sky" id="servicios"><svg class="wave" viewBox="0 0 1440 82" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 42Q200 -9 470 36T930 36T1440 32V82H0Z"/></svg>
-<div class="wrap"><h2>Servicios para tu perro</h2><div class="services"><article><img loading="lazy" src="assets/Patio-Amigos.jpg" alt="Dos amigos jugando bajo los árboles" width="1200" height="1200"><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 3l9 7v11H3ZM9 21v-6a3 3 0 0 1 6 0v6"/></svg></i><h3>Hotel canino</h3><p>¿Sales de viaje? Tu perro pasa el día jugando y tiene una habitación para descansar por la noche.</p><a href="https://wa.me/5212293255680?text=%C2%A1Hola%2C%20TotalCan!%20Me%20gustar%C3%ADa%20consultar%20disponibilidad%20de%20hotel%20para%20mi%20perro.">Consultar por WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></article>
-<article><img loading="lazy" src="assets/Alberca-Salto.jpg" alt="Dos perros saltando en la alberca bajo la palmera" width="1200" height="1200"><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></svg></i><h3>Guardería</h3><p>Un día de juegos en el patio, con amigos y tiempo para refrescarse en la alberca.</p><a href="https://wa.me/5212293255680?text=%C2%A1Hola%2C%20TotalCan!%20Me%20gustar%C3%ADa%20consultar%20disponibilidad%20de%20guarder%C3%ADa%20para%20mi%20perro.">Consultar por WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></article>
+<div class="wrap"><h2>Servicios para tu perro</h2><div class="services"><article><picture style="display:contents"><source type="image/webp" srcset="assets/Patio-Amigos-053d671e.webp"><img fetchpriority="low" decoding="async" loading="lazy" src="assets/Patio-Amigos.jpg" alt="Dos amigos jugando bajo los árboles" width="1200" height="1200"></picture><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 3l9 7v11H3ZM9 21v-6a3 3 0 0 1 6 0v6"/></svg></i><h3>Hotel canino</h3><p>¿Sales de viaje? Tu perro pasa el día jugando y tiene una habitación para descansar por la noche.</p><a href="https://wa.me/5212293255680?text=%C2%A1Hola%2C%20TotalCan!%20Me%20gustar%C3%ADa%20consultar%20disponibilidad%20de%20hotel%20para%20mi%20perro.">Consultar por WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></article>
+<article><picture style="display:contents"><source type="image/webp" srcset="assets/Alberca-Salto-a56b9490.webp"><img fetchpriority="low" decoding="async" loading="lazy" src="assets/Alberca-Salto.jpg" alt="Dos perros saltando en la alberca bajo la palmera" width="1200" height="1200"></picture><div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></svg></i><h3>Guardería</h3><p>Un día de juegos en el patio, con amigos y tiempo para refrescarse en la alberca.</p><a href="https://wa.me/5212293255680?text=%C2%A1Hola%2C%20TotalCan!%20Me%20gustar%C3%ADa%20consultar%20disponibilidad%20de%20guarder%C3%ADa%20para%20mi%20perro.">Consultar por WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></article>
 </div></div></section>
 <section class="wrap block" id="galeria"><div class="heading"><h2>Un día en TotalCan</h2><a href="https://www.instagram.com/totalcanveracruz/">@totalcanveracruz <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div>
-<div class="grid"><a class="photo" href="assets/Alberca-Golden.jpg"><img loading="lazy" src="assets/Alberca-Golden.jpg" alt="Golden retriever en la alberca de TotalCan" width="1200" height="1200"></a>
-<a class="photo" href="assets/Patio-Pelota.jpg"><img loading="lazy" src="assets/Patio-Pelota.jpg" alt="Perros corriendo en el patio con una pelota" width="1200" height="1200"></a>
-<a class="photo" href="assets/Alberca-Salto.jpg"><img loading="lazy" src="assets/Alberca-Salto.jpg" alt="Dos perros saltando en la alberca bajo la palmera" width="1200" height="1200"></a>
-<a class="photo" href="assets/Patio-Amigos.jpg"><img loading="lazy" src="assets/Patio-Amigos.jpg" alt="Dos amigos jugando bajo los árboles" width="1200" height="1200"></a>
-<a class="photo" href="assets/Alberca-Rama.jpg"><img loading="lazy" src="assets/Alberca-Rama.jpg" alt="Perro nadando con una rama" width="1200" height="1200"></a>
-<a class="photo" href="assets/Patio-Peludo.jpg"><img loading="lazy" src="assets/Patio-Peludo.jpg" alt="Un pequeño huésped de pelo rizado en el patio" width="1200" height="1200"></a>
-<a class="photo" href="assets/Alberca-Salpicaduras.jpg"><img loading="lazy" src="assets/Alberca-Salpicaduras.jpg" alt="Tres perros jugando en el agua" width="1200" height="1200"></a>
-<a class="photo" href="assets/Patio-Carrera.jpg"><img loading="lazy" src="assets/Patio-Carrera.jpg" alt="Carrera en el patio junto al jardín" width="1200" height="1200"></a>
-<a class="photo" href="assets/Alberca-Chapuzon.jpg"><img loading="lazy" src="assets/Alberca-Chapuzon.jpg" alt="Un perro blanco nadando en la alberca" width="1200" height="1200"></a></div></section>
+<div class="grid"><a class="photo" href="assets/Alberca-Golden.jpg"><picture style="display:block;width:100%;height:100%"><source type="image/webp" srcset="assets/Alberca-Golden-a1a0191f.webp"><img fetchpriority="low" decoding="async" loading="lazy" src="assets/Alberca-Golden.jpg" alt="Golden retriever en la alberca de TotalCan" width="1200" height="1200"></picture></a>
+<a class="photo" href="assets/Patio-Pelota.jpg"><picture style="display:block;width:100%;height:100%"><source type="image/webp" srcset="assets/Patio-Pelota-920ce8cc.webp"><img fetchpriority="low" decoding="async" loading="lazy" src="assets/Patio-Pelota.jpg" alt="Perros corriendo en el patio con una pelota" width="1200" height="1200"></picture></a>
+<a class="photo" href="assets/Alberca-Salto.jpg"><picture style="display:block;width:100%;height:100%"><source type="image/webp" srcset="assets/Alberca-Salto-a56b9490.webp"><img fetchpriority="low" decoding="async" loading="lazy" src="assets/Alberca-Salto.jpg" alt="Dos perros saltando en la alberca bajo la palmera" width="1200" height="1200"></picture></a>
+<a class="photo" href="assets/Patio-Amigos.jpg"><picture style="display:block;width:100%;height:100%"><source type="image/webp" srcset="assets/Patio-Amigos-053d671e.webp"><img fetchpriority="low" decoding="async" loading="lazy" src="assets/Patio-Amigos.jpg" alt="Dos amigos jugando bajo los árboles" width="1200" height="1200"></picture></a>
+<a class="photo" href="assets/Alberca-Rama.jpg"><picture style="display:block;width:100%;height:100%"><source type="image/webp" srcset="assets/Alberca-Rama-a13acf2d.webp"><img fetchpriority="low" decoding="async" loading="lazy" src="assets/Alberca-Rama.jpg" alt="Perro nadando con una rama" width="1200" height="1200"></picture></a>
+<a class="photo" href="assets/Patio-Peludo.jpg"><picture style="display:block;width:100%;height:100%"><source type="image/webp" srcset="assets/Patio-Peludo-5120be01.webp"><img fetchpriority="low" decoding="async" loading="lazy" src="assets/Patio-Peludo.jpg" alt="Un pequeño huésped de pelo rizado en el patio" width="1200" height="1200"></picture></a>
+<a class="photo" href="assets/Alberca-Salpicaduras.jpg"><picture style="display:block;width:100%;height:100%"><source type="image/webp" srcset="assets/Alberca-Salpicaduras-037d2801.webp"><img fetchpriority="low" decoding="async" loading="lazy" src="assets/Alberca-Salpicaduras.jpg" alt="Tres perros jugando en el agua" width="1200" height="1200"></picture></a>
+<a class="photo" href="assets/Patio-Carrera.jpg"><picture style="display:block;width:100%;height:100%"><source type="image/webp" srcset="assets/Patio-Carrera-1c3cc258.webp"><img fetchpriority="low" decoding="async" loading="lazy" src="assets/Patio-Carrera.jpg" alt="Carrera en el patio junto al jardín" width="1200" height="1200"></picture></a>
+<a class="photo" href="assets/Alberca-Chapuzon.jpg"><picture style="display:block;width:100%;height:100%"><source type="image/webp" srcset="assets/Alberca-Chapuzon-2c4f9fc1.webp"><img fetchpriority="low" decoding="async" loading="lazy" src="assets/Alberca-Chapuzon.jpg" alt="Un perro blanco nadando en la alberca" width="1200" height="1200"></picture></a></div></section>
 <section class="rr-list" id="lista-practica" aria-labelledby="titulo-lista">
 <div class="rr-head"><div class="rr-tag">TotalCan · Lista práctica · <output aria-label="Progreso de la lista" aria-live="polite"></output></div>
 <h2 id="titulo-lista">Qué preparar para la primera visita</h2><p>Para una tarde de guardería o una noche de hospedaje en El Conchal, Veracruz, revisa estos puntos antes de salir de casa.</p></div>
 <div class="rr-body">
-<label class="rr-row"><input type="checkbox"><span><strong>Estancia</strong>Confirma las fechas, la disponibilidad, el precio y la hora de entrada y recogida. La guardería es de día. Para pasar la noche, pregunta por el hotel.</span></label>
+<label class="rr-row"><input type="checkbox"><span><strong>Estancia</strong>Confirma el precio, las fechas y las horas de entrada y recogida. La recepción abre de lunes a viernes de 9:30 a 19:00 y los sábados de 9:30 a 18:00. Los domingos está cerrada.</span></label>
 <label class="rr-row"><input type="checkbox"><span><strong>Cartilla de vacunación</strong>Ten a mano la cartilla completa. TotalCan pide las vacunas múltiple y antirrábica.</span></label>
 <label class="rr-row"><input type="checkbox"><span><strong>Protección contra parásitos</strong>Comprueba que la protección contra pulgas y garrapatas siga vigente y que la desparasitación interna se haya realizado hace menos de tres meses.</span></label>
 <label class="rr-row"><input type="checkbox"><span><strong>Convivencia</strong>Tu perro debe ser sociable con las personas. Cuéntanos cómo se adapta a lugares nuevos.</span></label>
 <label class="rr-row"><input type="checkbox"><span><strong>Equipaje</strong>Pregunta si debes llevar su alimento habitual y qué objetos personales se admiten.</span></label>
 
-<p class="rr-note">¿Aún no tienes reserva? Indica si buscas hotel o guardería y las fechas que necesitas.</p>
+<p class="rr-note">Para llegar a TotalCan, busca Calle 6, lote 8, El Conchal, Veracruz, C. P. 95264.</p>
 <div class="rr-actions rr-controls" hidden><button class="rr-print" type="button">Imprimir lista o guardar en PDF</button><button class="rr-reset" type="button">Reiniciar</button></div>
-<div class="rr-actions rr-links"><a href="#contacto">Consultar disponibilidad</a> <a href="#preguntas">Revisar los requisitos</a></div>
+<div class="rr-actions rr-links"><a href="#contacto">Ver ubicación y contacto</a> <a href="#preguntas">Revisar los requisitos</a></div>
 </div>
 </section>
 <section class="wrap block faq" id="preguntas"><h2>Preguntas<br> frecuentes</h2><div><details>
@@ -126,13 +164,27 @@
 </details>
 <details><summary>¿Puede venir sin quedarse a dormir?</summary>
 <p>¡Sí! Para eso tenemos la guardería. Lo traes a jugar y lo recoges el mismo día.</p></details>
+<details><summary>¿Puedo llevar o recoger a mi perro el domingo?</summary>
+<p>Los domingos la recepción está cerrada. Si tu viaje incluye un domingo, revisa el <a href="#horario">horario de recepción</a> y acuerda con nosotros las fechas de entrada y recogida antes de reservar.</p></details>
+<details><summary>¿El hotel incluye un baño para mi perro?</summary>
+<p>Sí. El hotel incluye un baño de cortesía a la quinta noche de hospedaje. El baño no se puede reservar por separado.</p></details>
+<details><summary>¿Ofrecen estética canina o atención veterinaria?</summary>
+<p>En TotalCan ofrecemos únicamente hotel y guardería para perros. No contamos con estética canina ni servicios veterinarios.</p></details>
 <details><summary>¿Cuánto cuesta la estancia?</summary>
-<p><a href="https://wa.me/5212293255680?text=%C2%A1Hola%2C%20TotalCan!%20%C2%BFMe%20pueden%20cotizar%20una%20estancia%20para%20mi%20perro%3F">Escríbenos por WhatsApp</a> con las fechas de tu visita y te confirmamos el precio y la disponibilidad.</p></details>
+<p><a href="https://wa.me/5212293255680?text=%C2%A1Hola%2C%20TotalCan!%20%C2%BFMe%20pueden%20cotizar%20una%20estancia%20para%20mi%20perro%3F">Escríbenos por WhatsApp</a> e indica si necesitas guardería de día u hotel con hospedaje. Incluye las fechas de entrada y salida para que te confirmemos el precio y la disponibilidad. Si necesitas transporte, consulta si hay traslado para tu zona y tus fechas antes de reservar.</p></details>
 <details><summary>¿Qué pasa si mi perro no sabe nadar?</summary>
 <p>¡Puede disfrutar de la alberca igual! Es poco profunda y está pensada para que los perros jueguen y se refresquen sin tener que nadar.</p></details></div></section>
-<section id="contacto"><div class="wrap contact"><div><h2>¿Cuándo vienes?</h2><p>Cuéntanos qué fechas tienes en mente.</p><a class="btn" href="https://wa.me/5212293255680?text=%C2%A1Hola%2C%20TotalCan!%20Me%20gustar%C3%ADa%20consultar%20disponibilidad%20para%20mi%20perro."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 17A10 10 0 1 1 7 20.6L2 22Z"/><path fill="currentColor" stroke="none" d="M8 6.5q-3 2-.5 5.8 3.6 5.1 8 5 2.4-.5 2.3-2.8L14.4 13l-1.5 1.6q-3-1.2-4-4L10 9.2 9 6.5Z"/></svg> Escribir por WhatsApp</a></div>
-<address><strong><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg> El Conchal, Veracruz</strong><p>Calle 6, lote 8, El Conchal,<br>Alvarado, Veracruz, México, 95250.</p>
-<a href="https://www.google.com/maps/search/?api=1&amp;query=TotalCan+El+Conchal+Alvarado+Veracruz+Mexico">Abrir en Google Maps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><br><a href="tel:+522293255680">+52 229 325 5680</a></address></div></section></main>
+<section id="contacto"><div class="wrap contact"><div><h2>¿Cuándo vienes?</h2><p>Cuéntanos si buscas hotel o guardería y para qué fechas.</p>
+<h3 id="horario">Horario de recepción</h3>
+<dl class="horario" aria-labelledby="horario">
+<div><dt>Lunes a viernes</dt><dd>9:30 a 19:00</dd></div>
+<div><dt>Sábados</dt><dd>9:30 a 18:00</dd></div>
+<div><dt>Domingos</dt><dd>Cerrado</dd></div>
+</dl>
+<a class="btn" href="https://wa.me/5212293255680?text=%C2%A1Hola%2C%20TotalCan!%20Me%20gustar%C3%ADa%20consultar%20disponibilidad%20para%20mi%20perro."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 17A10 10 0 1 1 7 20.6L2 22Z"/><path fill="currentColor" stroke="none" d="M8 6.5q-3 2-.5 5.8 3.6 5.1 8 5 2.4-.5 2.3-2.8L14.4 13l-1.5 1.6q-3-1.2-4-4L10 9.2 9 6.5Z"/></svg> Escribir por WhatsApp</a></div>
+<address><strong><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg> El Conchal, Veracruz</strong><p>Calle 6, lote 8, El Conchal,<br>Alvarado, Veracruz, México, C. P. 95264.</p>
+<p class="mapa-nota">En Google Maps, la dirección aparece como Boca del Río. Abre la ubicación de TotalCan para consultar la ruta.</p>
+<a href="https://maps.app.goo.gl/4aNLGmX5td8ZwGJW8">Abrir en Google Maps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a><br><a href="tel:+522293255680">+52 229 325 5680</a></address></div></section></main>
 <footer class="wrap"><a class="brand" href="#inicio"><img src="assets/marca.svg" alt="" width="70" height="70">Total<span>Can</span></a><a href="https://www.instagram.com/totalcanveracruz/">Instagram</a><a href="https://www.facebook.com/totalcan">Facebook</a></footer>
 <dialog id="viewer" aria-label="Fotos de TotalCan"><button id="close" aria-label="Cerrar">×</button><img id="full" alt=""><div class="controls"><button id="prev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button><span id="count" aria-live="polite"></span><button id="next" aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></dialog><script>
 (() => {

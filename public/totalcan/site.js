@@ -32,7 +32,13 @@
     function show(value) {
       index = (value + photos.length) % photos.length;
       const link = photos[index];
-      image.src = link.href;
+      // El carrusel usa la vista ligera. El visor conserva el original de cada enlace.
+      const preview = image.closest('picture')?.querySelector('source[type="image/webp"]');
+      if (preview) {
+        const nextSource = link.querySelector('source[type="image/webp"]')?.srcset || '';
+        if (preview.srcset !== nextSource) preview.srcset = nextSource;
+      }
+      if (image.src !== link.href) image.src = link.href;
       image.alt = link.querySelector('img')?.alt ?? '';
       if (counter) counter.textContent = (index + 1) + ' / ' + photos.length;
     }
